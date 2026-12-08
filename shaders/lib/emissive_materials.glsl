@@ -11,7 +11,7 @@ vec3 emissive_color = vec3(1.0);
 #if (defined EMISSIVE_ORE || defined EMISSIVE_MATERIAL)
     float correct_light = 1.0;
     float correct_light_ore = 1.0;  
-    vec3 color = pure_block_color.rgb;
+    vec3 color = pure_block_color.rgb + 0.0001;
     vec3 sqrt_color = sqrt(pure_block_color.rgb);
     float luma_color = luma(sqrt(pure_block_color.rgb)); 
     float luminance = luma(pure_block_color.rgb);
@@ -144,6 +144,8 @@ vec3 emissive_color = vec3(1.0);
         float factor_end     = isType(emitter_type, 11); // End Portal frame
         float factor_warped  = isType(emitter_type, 13); // Warped
         float factor_crimson = isType(emitter_type, 14); // Crimson
+
+        float factor_brewst = isType(emitter_type, 41); // Brewing stand
         
         // REDSTONE MATERIAL (emitter_type == 1)
         vec3 target_color_alt_redmat = vec3(1.0);
@@ -315,7 +317,7 @@ vec3 emissive_color = vec3(1.0);
         // COPPER BULB (emitter_type == 32)
         float d_color = max_color - min_color;
         float match_1_cbulb = float(color.r >= color.g && color.g >= color.b)
-                            * checkLum(max_color, 0.7, 1.0)
+                            * checkLum(max_color, 0.7, 2.0)
                             * step(0.325 * d_color, color.g - min_color)
                             * step(color.g - min_color, 0.842 * d_color)
                             * step(0.0001, d_color);
@@ -350,6 +352,11 @@ vec3 emissive_color = vec3(1.0);
         float brightness_crimson = smoothstep(0.6, 0.0, distance_to_target_crimson) * 25.0;
         float match_crimson = checkSat(saturation, 0.5, 1.0);
         emissive_color = mix(emissive_color, emissive_color * (1.0 + brightness_crimson * correct_light), match_crimson * factor_crimson);
+
+        // BREWING STAND (emitter_type = 41)
+        vec3 target_color_brewst = vec3(1.0, 0.7, 0.0);
+        float brewst_match = getColor(color, target_color_brewst, 0.25);
+        emissive_color = mix(emissive_color, emissive_color * 5.0 * vec3(1.0, 1.0, 0.7) * correct_light, brewst_match * factor_brewst);
     #endif
     }
 #endif
@@ -397,6 +404,7 @@ vec3 emissive_color = vec3(1.0);
         float factor_lanternItem     = isType(emitter_type, 38);
         float factor_glowstoneItem   = isType(emitter_type, 39);
         float factor_sealanternItem  = isType(emitter_type, 40);
+        float factor_brewstItem      = isType(emitter_type, 42);
 
         float match_torch = 1.0 - getColor(color, vec3(0.4353, 0.33, 0.2745), 0.22); // no stick
         // Soul torch
@@ -430,6 +438,11 @@ vec3 emissive_color = vec3(1.0);
 
         // Sea lantern
         emissive_color = mix(emissive_color, emissive_color * 0.6 * saturate(color, -0.66) / candle_color / mix(sqrt(luma(color)) * 2.0, 1.0, checkLum(luminance, 0.6, 1.0)) / mix(1.0, sqrt(luma(color)) * 1.25, checkLum(luminance, 0.6, 1.0)), factor_sealanternItem);
+       
+        // Brewing stand
+        vec3 target_color_brewst = vec3(1.0, 0.7, 0.0);
+        float brewst_match = getColor(color, target_color_brewst, 0.25);
+        emissive_color = mix(emissive_color, emissive_color * 5.0 * vec3(1.0, 1.0, 0.7) * correct_light, brewst_match * factor_brewstItem );
     #endif
 #endif
 

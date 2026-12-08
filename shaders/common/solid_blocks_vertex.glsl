@@ -219,6 +219,10 @@ void main() {
         else if (heldItemId == 9023 || heldItemId2 == 9023) temp_emitter = 39.0;
         else if (heldItemId == 9024 || heldItemId2 == 9024) temp_emitter = 40.0;
 
+        // Brewing stand
+        else if (mc_ex == 9025) temp_emitter = 41.0;
+        else if (heldItemId == 9025 || heldItemId2 == 9025) temp_emitter = 42.0;
+
         emitter_v = temp_emitter;
     #endif
 

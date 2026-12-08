@@ -76,7 +76,7 @@ float dist_ratio, visible_sky, sunInfluence, roughness;
 float ore_type_f, emitter_type_f, isGrass;
 float reflex_index2;
 vec3 final_candle_color;
-lowp vec4 pure_block_color; 
+vec4 pure_block_color; 
 vec2 pixel_size;
 
 #include "/lib/luma.glsl"
@@ -108,9 +108,11 @@ vec2 pixel_size;
 
 #include "/lib/end_portal.glsl"
 vec3 computeRealLight(vec3 omni, vec3 directColor, float directStrength, vec3 shadow, vec3 material, vec3 candle) {
-    vec3 spec_energy;
+    vec3 spec_energy = vec3(0.0); // fix vulkan NaN
     #if MATERIAL_GLOSS > 0
-        if(luma(material) > 0.0) spec_energy = material / (1.0 + material * 0.05); 
+        vec3 safe_mat = max(material, vec3(0.0));
+        float has_spec = step(1e-5, luma(safe_mat));
+        spec_energy = (safe_mat / (1.0 + safe_mat * 0.05)) * has_spec;
     #endif
     return (omni + shadow * directColor * (directStrength * (1.0 + spec_energy)) * (1.0 - (rainStrength * 0.75))) + candle;
 }
@@ -167,8 +169,8 @@ void main() {
 
     // === Auxiliary
     pure_block_color = texture2D(tex, final_uv);
-    lowp vec4 block_color = pure_block_color * tint_color;
-    lowp float block_luma = luma(block_color.rgb);
+    vec4 block_color = pure_block_color * tint_color;
+    float block_luma = luma(block_color.rgb);
 
     pixel_size = vec2(pixelSizeX, pixelSizeY);
     final_candle_color = candle_color;
@@ -212,9 +214,9 @@ void main() {
         #endif
 
         #if defined COLORED_SHADOW
-            vec3 shadow_c = mix(getColoredShadowAL(shadow_real_pos, dither, flat_normal), vec3(1.0), shadow_diffuse);
+            vec3 shadow_c = mix(getColoredShadow(shadow_real_pos, dither), vec3(1.0), shadow_diffuse);
         #else
-            vec3 shadow_c = mix(getShadowAL(shadow_real_pos, dither, flat_normal), vec3(1.0), shadow_diffuse);
+            vec3 shadow_c = mix(getShadow(shadow_real_pos, dither), vec3(1.0), shadow_diffuse);
         #endif
     #else
         vec3 shadow_c = vec3(abs((light_mix * 2.0) - 1.0));
@@ -345,8 +347,6 @@ void main() {
         block_color.rgb = saturate(block_color.rgb, mix(0.6, 1.0, min(luma(shadow_c) + rainStrength, 1.0)));
         }
 
-    block_color.rgb = saturate(block_color.rgb, mix(1.0, 0.7, rainStrength));
-
     #if (MATERIAL_GLOSS > 0 && !defined NETHER)
         vec3 gloss;
         if(block_type != 1.0){
@@ -357,7 +357,7 @@ void main() {
         vec3 real_light = computeRealLight(omni_light, direct_light_color, shadow_c_relief, shadow_c, gloss * max(block_luma2, 0.0), candle_color);
     #else
         vec3 gloss = vec3(0.0);
-        vec3 real_light = computeRealLight(omni_light, direct_light_color, directLight2, shadow_c, vec3(0.0), candle_color);
+        vec3 real_light = computeRealLight(omni_light, direct_light_color, direct_light_strength, shadow_c, vec3(0.0), candle_color);
     #endif
 
     block_color.rgb *= mix(real_light, vec3(1.0), nightVision * 0.125);

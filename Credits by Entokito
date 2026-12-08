@@ -3,7 +3,7 @@
  | _|___| |__ | |  | | | _|  (_-| ' \/ _` / _` / -_| '_(_-< |__ \
  |___|  |____|___| |_| |___| /__|_||_\__,_\__,_\___|_| /__/ |___/
                                                                  
-# E-LITE shaders version 5.1.5
+# E-LITE shaders version 5.2 Beta
 
 MakeUp - Ultrafast original creator: Javier Garduño
 Links:
@@ -20,12 +20,19 @@ Changelog:
 - avc1657
 
 # OVERVIEW
-- Hotfix for dynamic handlights.
+- 
+
+# General changes:
+- Brewing stand now glows. (Requires emissive materials enabled to work)
+- Daylight color is slight warmer.
+- Fog is a little stronger when not using Distant Horizons/Voxy.
 
 # Bugfixes:
-- Fixed dynamic handlight not working.
+- Fixed broken fog during rain, also fixed unmatched fog with Distant Horizons/Voxy.
+- Fixed blown pixels on observer texture (vanilla).
+- Fixed some visual issues while using Iris w/ Vulkan.
 
-Version code: ELT515
+Version code: BT52
 
 Based on MakeUp Ultrafast 9.6
 

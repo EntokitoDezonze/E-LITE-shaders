@@ -13,12 +13,8 @@
 #else
     #ifdef FOG_ACTIVE  // Fog active
         #if COLOR_SCHEME != 5
-            #if VOL_LIGHT < 1 && V_CLOUDS > 0
-                float fogInfluence = dayBF(mix(1.0, 1.333, pow(sunInfluence, 0.333)), mix(1.01, 1.333, pow(sunInfluence, 0.333)), 1.0); // works fine :)
-            #elif VOL_LIGHT > 0 && V_CLOUDS < 1
-                float fogInfluence = dayBF(mix(1.0, 1.11, fastpow(sunInfluence, 6.0)), 1.0, 1.0);
-            #elif VOL_LIGHT > 0 && V_CLOUDS > 0
-                float fogInfluence = dayBF(mix(1.0, 1.11, fastpow(sunInfluence, 6.0)), 1.0, 1.0);
+            #if (VOL_LIGHT == 0 && V_CLOUDS > 0)
+                float fogInfluence = dayBF(mix(1.0, 1.333, pow(sunInfluence, 0.333)), mix(1.01, 1.333, pow(sunInfluence, 0.333)), 1.0);
             #else
                 float fogInfluence = dayBF(mix(1.0, 1.11, fastpow(sunInfluence, 6.0)), 1.0, 1.0);
             #endif
@@ -40,6 +36,8 @@
             fogColorMod = saturate(fogColorMod * 0.5, 0.0);
         #endif
 
+        fogColorMod = mix(fogColorMod, saturate(fogColorMod * vec3(0.8, 0.975, 1.0) * dayBF(0.8, 0.5, 0.6), 0.5), rainStrength);
+
         float fogmix;
         #if defined DISTANT_HORIZONS || defined VOXY
             fogmix = smoothstep(0.0, 1.01, dist_ratio);
@@ -52,7 +50,7 @@
             if(darknessFactor > .01) {
                 fog_texture = vec3(0.0);
             } else {
-                fog_texture = mix(fogColorMod, texture2D(gaux4, gl_FragCoord.xy * vec2(pixelSizeX, pixelSizeY)).rgb, fogmix);
+                fog_texture = mix(fogColorMod, texture2D(gaux4, gl_FragCoord.xy * vec2(pixelSizeX, pixelSizeY)).rgb * fogInfluence, fogmix);
             }
         #else
             vec3 fog_texture = mix(fogColorMod, texture2D(gaux4, gl_FragCoord.xy * vec2(pixelSizeX, pixelSizeY)).rgb, fogmix);
