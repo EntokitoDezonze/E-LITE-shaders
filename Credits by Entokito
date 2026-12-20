@@ -25,12 +25,13 @@ Changelog:
 # General changes:
 - Brewing stand now glows. (Requires emissive materials enabled to work)
 - Daylight color is slight warmer.
-- Fog is a little stronger when not using Distant Horizons/Voxy.
 
 # Bugfixes:
 - Fixed broken fog during rain, also fixed unmatched fog with Distant Horizons/Voxy.
 - Fixed blown pixels on observer texture (vanilla).
 - Fixed some visual issues while using Iris w/ Vulkan.
+- Fixed some copper bulb color issues.
+- Fixed FXAA not working.
 
 Version code: BT52
 

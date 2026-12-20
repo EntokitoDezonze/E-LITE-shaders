@@ -321,7 +321,7 @@ vec3 emissive_color = vec3(1.0);
                             * step(0.325 * d_color, color.g - min_color)
                             * step(color.g - min_color, 0.842 * d_color)
                             * step(0.0001, d_color);
-        emissive_color = mix(emissive_color, emissive_color * mix(vec3(0.15) / sqrt(luma(color)), vec3(1.0, 0.75, 0.5) * 0.8, match_1_cbulb * checkLum(luminance, 0.0, 1.0)) / candle_color, factor_cbulb);
+        emissive_color = mix(emissive_color, emissive_color * mix(vec3(1.0), vec3(1.0, 0.75, 0.5) * 2.5, match_1_cbulb * checkLum(luminance, 0.0, 1.0)), factor_cbulb);
         
         // RAIL (emitter_type == 10)
         vec3 target_color_rail = vec3(1.0, 0.0, 0.0);

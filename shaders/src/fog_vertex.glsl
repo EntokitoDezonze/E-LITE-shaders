@@ -28,7 +28,7 @@ float dist_ratio;
     float sunDayFactor = max(dayBF(dayBF(1.0, 0.1, 0.0), 0.1, dayBF(-10.0, 0.1, 0.0)), 0.0);
 
     #if defined DISTANT_HORIZONS || defined VOXY
-        float dynamic_density = 0.008 + (0.001 * sunInfluence * sunDayFactor);
+        float dynamic_density = 0.007 + (0.001 * sunInfluence * sunDayFactor);
     #else
         float dynamic_density = 0.01 + (0.004 * sunInfluence * sunDayFactor);
     #endif

@@ -21,7 +21,7 @@ uniform float viewHeight;
 uniform int frameCounter;
 uniform float frameTime;
 uniform mat4 gbufferModelViewInverse;
-uniform vec2 eyeBrightnessSmooth;
+uniform ivec2 eyeBrightnessSmooth;
 uniform vec3 cameraPosition;
 
 #if STAR_SLIDER == 2 || defined THE_END 

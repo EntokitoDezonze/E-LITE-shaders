@@ -101,7 +101,7 @@ const int colortex0Format = RGB8;
 const int gaux1Format = RGBA8;
 const int gaux2Format = R8;
 const int gaux3Format = R16F;
-const int gaux4Format = R11F_G11F_B10F;
+const int gaux4Format = RGBA8;
 
 const int shadowcolor0Format = RGBA8;
 */
@@ -191,9 +191,13 @@ void main() {
     #else
        vec3 block_color = texture2DLod(colortex1, pixelUV, 0.0).rgb;
 
+        #if defined FXAA && !defined PS1_LIKE
+            block_color = fxaa311(block_color, 6, pixelUV);
+        #endif 
+
        #if AA_TYPE == 3 && !defined PS1_LIKE
             block_color = sharpen(colortex1, block_color, pixelUV);
-        #endif   
+        #endif  
     #endif
 
     float luma_factor = luma(block_color);

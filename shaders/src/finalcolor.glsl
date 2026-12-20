@@ -40,9 +40,9 @@
 
         float fogmix;
         #if defined DISTANT_HORIZONS || defined VOXY
-            fogmix = smoothstep(0.0, 1.01, dist_ratio);
+            fogmix = pow(fog_adj, 32.0);
         #else
-            fogmix = fog_adj * fog_adj;
+            fogmix = fog_adj * fog_adj * fog_adj;
         #endif
 
         #if MC_VERSION >= 11900

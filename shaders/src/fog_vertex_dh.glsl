@@ -12,7 +12,7 @@
     float sunInfluence = sunAngle * sunAngle * sunAngle; 
 
     float sunDayFactor = max(dayBF(dayBF(1.0, 0.1, 0.0), 0.1, dayBF(-10.0, 0.1, 0.0)), 0.0);
-    float dynamic_density = 0.008 + (0.001 * sunInfluence * sunDayFactor);
+    float dynamic_density = 0.007 + (0.001 * sunInfluence * sunDayFactor);
     dynamic_density *= fog_intensity_coeff;
 
     #ifdef NEAR_FOG

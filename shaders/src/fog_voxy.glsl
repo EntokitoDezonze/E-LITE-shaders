@@ -29,7 +29,7 @@ float nearFogVoxy = 0.0;
     float sunAngle = smoothstep(-0.8, 1.0, dot(dirToSun, viewPositionNormalized));
     float sunInfluenceV = sunAngle * sunAngle * sunAngle; 
     float sunDayFactor = max(dayBlendFloatVoxyN(dayBlendFloatVoxyN(1.0, 0.1, 0.0, dayMixerV, nightMixerV, dayMomentV), 0.1, dayBlendFloatVoxyN(-10.0, 0.1, 0.0, dayMixerV, nightMixerV, dayMomentV), dayMixerV, nightMixerV, dayMomentV), 0.0);
-    float dynamic_density = 0.008 + (0.001 * sunInfluenceV * sunDayFactor);
+    float dynamic_density = 0.007 + (0.001 * sunInfluenceV * sunDayFactor);
     dynamic_density *= fog_intensity_coeff;
 
     #ifdef NEAR_FOG
