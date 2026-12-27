@@ -6,14 +6,20 @@ profile.low=§b§lBajo
 profile.medium=§a§lMedio (Estándar)
 profile.high=§e§lAlto
 profile.extreme=§4§lExtremo
-profile.max=§5§lMAX
+profile.max=§d§lMAX
 
 profile.comment=Los perfiles "Sin sombras" están diseñados para equipos de bajo rendimiento. Los perfiles tradicionales añaden gradualmente sombras de alta calidad y efectos avanzados. Por favor, experimente con las opciones para encontrar su mejor configuración.
 
 #Acerca de
 #############################
-option.ACERCADE=§lE-LITE por Entokito
-option.ACERCADE.comment=¡Gracias por usar este shader! :). Configura los controles de calidad nativos de Iris u OptiFine en valores normales o predeterminados para una mejor calidad. Modificado por: @Entokito, traducción al español por ediortiz y tasxatzial.
+option.ACERCADE=§lE-LITE shaders§r
+option.ACERCADE.comment=¡Qué bueno que estás aquí! :). Configura los ajustes de Iris/OptiFine en los valores predeterminados para la mejor experiencia. Build: Beta. Fecha: 27 de diciembre de 2026. Basado en MakeUp Ultrafast 9.6. Gracias a tasxatzial y avc1657.
+value.ACERCADE.1=§f§lde Entokito
+value.ACERCADE.2=§9§lde Entokito
+value.ACERCADE.3=§b§lde Entokito
+value.ACERCADE.4=§a§lde Entokito
+value.ACERCADE.5=§e§lde Entokito
+value.ACERCADE.6=§d§lde Entokito
 
 #Estilo
 option.STYLE=§lEstilo
@@ -21,6 +27,10 @@ value.STYLE.1=§6§lNatural
 value.STYLE.2=§b§lVanilla
 
 option.STYLE.comment=Natural: Se enfoca en lo visual, realzando la estética. Vanilla: Preserva la estética original de Minecraft.
+
+option.CREDITS=Créditos
+option.CREDITS.comment=Entokito: modificador y traductor. Javier Garduño: creador de MakeUp Ultrafast. tasxatzial y avc1657: beta testers.
+value.CREDITS.0=
 
 #Opciones
 #############################
@@ -78,7 +88,7 @@ value.SHADOW_DISTANCE_SLIDER.4=§a§lMedia §0§a(8 cks)
 value.SHADOW_DISTANCE_SLIDER.5=§a§lMedia §0§a(10 cks)
 value.SHADOW_DISTANCE_SLIDER.6=§e§lAlta §0§e(12 cks)
 value.SHADOW_DISTANCE_SLIDER.7=§4§lExtrema §0§4(14 cks)
-value.SHADOW_DISTANCE_SLIDER.8=§5§lMAX §0§5(16 cks)
+value.SHADOW_DISTANCE_SLIDER.8=§d§lMAX §0§d(16 cks)
 
 option.SHADOW_QTY_SLIDER=§c▶§r Calidad de sombras
 option.SHADOW_QTY_SLIDER.comment=Esta opción tiene un alto impacto en el rendimiento. "Medio" es el punto de equilibrio.
@@ -159,7 +169,7 @@ option.SELECTIVE_TAA.comment=Aplica de forma selectiva el temporal supersampling
 option.RENDER_SCALE_INT=Modo §c§lFSR§r
 option.RENDER_SCALE_INT.comment=Ajusta la resolución de renderizado. 50% recomendado para 4K. §c§l§oFSR 1§r reescala la imagen en resoluciones bajas.
 
-value.RENDER_SCALE_INT.100=§5§l§oNativo
+value.RENDER_SCALE_INT.100=§d§l§oNativo
 value.RENDER_SCALE_INT.85=§4§lUltra calidad
 value.RENDER_SCALE_INT.76=§e§lCalidad
 value.RENDER_SCALE_INT.67=§a§lEquilibrado
@@ -233,7 +243,7 @@ value.USE_WATER_TURBULENCE.1=Baja
 value.USE_WATER_TURBULENCE.2=Media
 value.USE_WATER_TURBULENCE.3=Alta
 
-option.COLOR_SCHEME=§lEsquema de color
+option.COLOR_SCHEME=§lEsq. de color
 option.COLOR_SCHEME.comment=Realistic+: Colores realistas. Legado: Colores de LITE 3.3. Vanilla: Colores originales. Cursed: Oscuro y aterrador. Realista (Simple): Colores simples. Custom: Elige tus propios colores. Realista (Polución): Simula la polución del aire.
 value.COLOR_SCHEME.2=§b§lRealista+
 value.COLOR_SCHEME.3=§6§lLegado (LITE)
@@ -309,7 +319,7 @@ value.CIRRUS_STEPS_AVG.5=§e§lAlta
 
 option.SIMPLE_SKY=§b▶§r Tipo de cielo
 option.SIMPLE_SKY.comment=Solo usar con Realista+. Mejora el rendimiento un 5%.
-value.SIMPLE_SKY.0=§5§lE-LITE 5
+value.SIMPLE_SKY.0=§d§lE-LITE 5
 value.SIMPLE_SKY.1=LITE 4.1
 
 
@@ -406,13 +416,13 @@ option.END_STARS=§9▶§r Estrellas en El End
 
 option.STARS_BRIGHTNESS=Brillo estelar
 option.STARS_COVERAGE=Cobertura estelar
-option.STARS_COVERAGE.comment=Multiplicador de cobertura de las estrellas. Solo afecta a las estrellas §5§lMAX§r.option.STARS_COVERAGE.comment=Multiplicador de cobertura de las estrellas. Solo afecta a las estrellas §5§lMAX§r.
+option.STARS_COVERAGE.comment=Multiplicador de cobertura de las estrellas. Solo afecta a las estrellas §d§lMAX§r.option.STARS_COVERAGE.comment=Multiplicador de cobertura de las estrellas. Solo afecta a las estrellas §d§lMAX§r.
 option.CUSTOM_SKYFIX=Fix de cielos pers.
 
 option.SANDSTORM=§9▶§r Tormenta de arena
 option.SANDSTORM.comment=Habilita tormentas en biomas áridos. (Requiere Niebla por Bioma).
 
-option.NEAR_FOG=§9▶§r Niebla cercana
+option.NEAR_FOG=§9▶§r Niebla baja
 option.NEAR_FOG.comment=Añade niebla cerca del jugador para mayor inmersión y profundidad.
 
 option.FOG_TINT=Color de la niebla
@@ -472,11 +482,11 @@ option.HOVER.comment=¡Hola! Aquí encontrarás información sobre E-LITE shader
 value.HOVER.0=
 
 option.VERSION=Info. de versión
-option.VERSION.comment=Nome: §lE-LITE §rshaders §5§l5.2§r. Build: Beta. Código: §5§lBT52§r. Fecha de la versión: 23 de Noviembre 2026. Basado en MakeUp Ultrafast 9.6
+option.VERSION.comment=Nome: §lE-LITE §rshaders §d§l5.2§r. Build: Beta. Código: §d§lBT52§r. Fecha de la versión: 23 de Noviembre 2026. Basado en MakeUp Ultrafast 9.6
 value.VERSION.0=
 
 option.PROFILES=Perfiles gráficos
-option.PROFILES.comment=§lMínimo§r: Sombreado puro.§9§lMuy bajo§r a §5§lMAX§r: Aumenta progresivamente la calidad y la cantidad de efectos, pero a costa del rendimiento. ¡Elige lo que mejor se adapte a ti!
+option.PROFILES.comment=§lMínimo§r: Sombreado puro.§9§lMuy bajo§r a §d§lMAX§r: Aumenta progresivamente la calidad y la cantidad de efectos, pero a costa del rendimiento. ¡Elige lo que mejor se adapte a ti!
 value.PROFILES.0=
 
 option.STYLES=Estilos
@@ -533,7 +543,7 @@ screen.ACCESIBILITY_SCREEN=Accesibilidad
 screen.ACCESIBILITY_SCREEN.comment=Configurar opciones de Accesibilidad
 
 screen.CUSTOM_COLORS_SCREEN=Colores personalizados
-screen.CUSTOM_COLORS_SCREEN.comment=Configurar colores personalizados. §l(Utilice el esquema de color "Personalizado" para que los cambios surtan efecto)
+screen.CUSTOM_COLORS_SCREEN.comment=Configurar colores personalizados. §l(Utilice el Esq. de color "Personalizado" para que los cambios surtan efecto)
 screen.CUSTOM_COLORS_DAY=Colores personalizados de día
 screen.CUSTOM_COLORS_SUNSET=Colores personalizados de atardecer/amanecer
 screen.CUSTOM_COLORS_NIGHT=Colores personalizados de noche

@@ -6,22 +6,30 @@ profile.low=§b§lBaixo
 profile.medium=§a§lMédio (Padrão)
 profile.high=§e§lAlto
 profile.extreme=§4§lExtremo
-profile.max=§5§lMAX
+profile.max=§d§lMAX
 
 profile.comment=Os perfis “Sem sombras” são feitos para máquinas de baixo desempenho, não levando em conta as sombras. Os perfis tradicionais adicionam gradualmente sombras de maior qualidade e efeitos mais avançados. Experimente as opções disponíveis e encontre a melhor combinação para você.
 
 #About
 #############################
-option.ACERCADE=§lE-LITE por Entokito
-option.ACERCADE.comment=Obrigado por utilizar este shader! :). Defina os controles de qualidade nativos do Iris ou OptiFine nos valores normais ou predefinidos para obter uma melhor qualidade. Tradução para Português e modificação por: @Entokito
-value.ACERCADE.0=§5§lBT52
+option.ACERCADE=§lE-LITE shaders§r
+option.ACERCADE.comment=Que bom que você está aqui! :). Defina as configurações do Iris/OptiFine nos valores padrão para a melhor experiência. Build: Beta. Data: 27 de dezembro de 2026. Baseado no MakeUp Ultrafast 9.6. Obrigado a tasxatzial e avc1657.
+value.ACERCADE.1=§f§lpor Entokito
+value.ACERCADE.2=§9§lpor Entokito
+value.ACERCADE.3=§b§lpor Entokito
+value.ACERCADE.4=§a§lpor Entokito
+value.ACERCADE.5=§e§lpor Entokito
+value.ACERCADE.6=§d§lpor Entokito
 
 #Style
 option.STYLE=§lEstilo
 value.STYLE.1=§6§lNatural
 value.STYLE.2=§b§lVanilla
-
 option.STYLE.comment=Natural: Foca no visual, aprimorando a estética. Vanilla: Preserva a estética original do Minecraft.
+
+option.CREDITS=Créditos
+option.CREDITS.comment=Entokito: Modificador e tradutor. Javier Garduño: Criador do MakeUp Ultrafast. tasxatzial and avc1657: Beta testers.
+value.CREDITS.0=
 
 #Options
 #############################
@@ -40,13 +48,16 @@ option.BRIGHTNESS=Brilho
 option.GAMMA=Gama
 option.VIBRANCE=Vibrância
 option.VIBRANCE.comment=Similar à saturação, mas evita saturar elementos muito brilhantes.
+
 option.PS1_LIKE=Efeito PS1
 option.PS1_LIKE.comment=Aplica um filtro de pixelização na tela.
 option.RED=Vermelho
 option.GREEN=Verde
 option.BLUE=Azul
 option.EXPOSURE=Exposição
+
 option.RAYMARCH_STEPS=§a▶§r Raios do §a§lRaymarching§r
+value.RAYMARCH_STEPS.10=§d§lMAX
 option.RAYMARCH_STEPS.comment=Ajusta a quantidade de raios do §a§lRaymarching§r. Mais raios = mais qualidade. Diminuir essa configuração pode melhorar o desempenho.
 
 option.TONEMAPPING=Operador de Tonemap
@@ -55,8 +66,7 @@ value.TONEMAPPING.0=Legado
 value.TONEMAPPING.1=Lottes
 value.TONEMAPPING.2=ACES Fílmico
 value.TONEMAPPING.3=Psicodélico
-
-screen.HDR_SCREEN= Cores/Tonemapping
+value.TONEMAPPING.4=Uchimura
 
 option.HDR=§b▶§r Maior gama de cores
 option.HDR.comment=Preserva melhor a qualidade dos brilhos. Desativar pode melhorar a performance, mas a imagem perderá detalhes nas partes mais claras.
@@ -65,7 +75,7 @@ option.DOF_HDR=§b▶§r Mais cores na Prof. de Campo
 option.DOF_HDR.comment=Aumenta a gama de cores no efeito de Profundidade de Campo. Desativar pode melhorar a performance ao usar o DOF, mas pode causar faixas de cor.
 
 option.COLOR_BITS=§b▶§r Bits de Cor
-option.COLOR_BITS.comment=Ajusta quantos bits de cores podem ser mostrados na tela. Mais bits: Mais cores. Reduzir pode melhorar a performance, porém pode causar faixas de cor. Esta opção só funciona com "Maior gama de cores" desligado.
+option.COLOR_BITS.comment=Ajusta quantos bits de cores podem ser mostrados na tela. Mais bits: Mais cores. Reduzir esta opção pode melhorar a performance, porém pode causar faixas de cor. Esta opção só funciona com "Maior gama de cores" desligado.
 
 option.FOLIAGE_V=§9▶§r Folhas Realistas
 option.FOLIAGE_V.comment=Ativa a transparência de luz e efeito do vento para folhas e plantas.
@@ -79,7 +89,7 @@ value.SHADOW_DISTANCE_SLIDER.4=§a§lMédia §0§a(8 cks)
 value.SHADOW_DISTANCE_SLIDER.5=§a§lMédia §0§a(10 cks)
 value.SHADOW_DISTANCE_SLIDER.6=§e§lAlta §0§e(12 cks)
 value.SHADOW_DISTANCE_SLIDER.7=§4§lExtrema §0§4(14 cks)
-value.SHADOW_DISTANCE_SLIDER.8=§5§lMAX §0§5(16 cks)
+value.SHADOW_DISTANCE_SLIDER.8=§d§lMAX §0§d(16 cks)
 
 option.SHADOW_QTY_SLIDER=§c▶§r Qual. da Sombra
 option.SHADOW_QTY_SLIDER.comment=Escolha com sabedoria, pois essa opção tem um impacto de performance muito alto. Média é o equilíbrio entre qualidade e desempenho.
@@ -89,9 +99,15 @@ value.SHADOW_QTY_SLIDER.2=§b§lBaixa
 value.SHADOW_QTY_SLIDER.3=§a§lMédia
 value.SHADOW_QTY_SLIDER.4=§e§lAlta
 value.SHADOW_QTY_SLIDER.5=§4§lExtrema
-value.SHADOW_QTY_SLIDER.6=§5§lMAX
+value.SHADOW_QTY_SLIDER.6=§d§lMAX
 
 option.SHADOW_LOCK=Sombras pixeladas
+value.SHADOW_LOCK.0=Desligado
+value.SHADOW_LOCK.8=8x
+value.SHADOW_LOCK.16=16x
+value.SHADOW_LOCK.32=32x
+value.SHADOW_LOCK.64=64x
+value.SHADOW_LOCK.128=128x
 
 option.REFLECTION_SLIDER=§a▶§r Reflexos (Screen-Space)
 option.REFLECTION_SLIDER.comment=§b§lBaixo§r: Usa um método mais simples que inverte a imagem para simular reflexos, mas pode ser impreciso. §e§lAlto§r: Usa §a§lRaymarching§r, mais preciso, porém mais lento.
@@ -110,15 +126,15 @@ option.SHADOW_BLUR=Int. do borrão da sombra
 option.COLORED_SHADOW=§b▶§r Sombras Coloridas
 option.COLORED_SHADOW.comment=Ativa sombras coloridas para vidro colorido e gelo. (Ative esta opção antes de ativar as cáusticas)
 
-option.CAUSTICS=§9▶§r Cáusticas
-option.CAUSTICS_INTENSITY=Força das cáusticas
-option.CAUSTICS.comment=Faz a água projetar sombras em tempo real baseadas nas suas ondas. §l(Requer sombras coloridas ativadas)
-
 option.VOL_LIGHT=§e▶§r Raios de Luz
 option.VOL_LIGHT.comment=Baseado em profundidade: Ativa raios de luz baseados em profundidade; são um pouco lentos, mas funcionam melhor para distâncias de sombra curtas. Volumétrico: Ativa a luz volumétrica, mais precisa e rápida, mas requer sombras ativadas.
 value.VOL_LIGHT.0=Desligado
 value.VOL_LIGHT.1=Profundidade
 value.VOL_LIGHT.2=Volumétrico
+
+option.CAUSTICS=§9▶§r Cáusticas
+option.CAUSTICS_INTENSITY=Força das cáusticas
+option.CAUSTICS.comment=Faz a água projetar sombras em tempo real baseadas nas suas ondas. §l(Requer sombras coloridas ativadas)
 
 option.GODRAY_STEPS=§b▶§r Qual. Raios de Luz
 value.GODRAY_STEPS.2=§9§lMuito baixo
@@ -126,26 +142,24 @@ value.GODRAY_STEPS.3=§b§lBaixo
 value.GODRAY_STEPS.4=§a§lMédio
 value.GODRAY_STEPS.5=§e§lAlto
 value.GODRAY_STEPS.6=§4§lExtremo
-value.GODRAY_STEPS.7=§5§lMAX
+value.GODRAY_STEPS.7=§d§lMAX
 
 option.DOF=§a▶§r Profundidade de Campo
 option.DOF.comment=Ativa o desfoque baseado em profundidade de campo. Impacto médio no desempenho.
 
 option.DOF_STRENGTH=Força da Prof. de Campo
-value.DOF_STRENGTH.1.0=§5§lMAX
-
-option.DOF_SAMPLES_FACTOR=Fator de amostras do DOF
+value.DOF_STRENGTH.1.0=§d§lMAX
 
 option.VANILLA_AO=§1▶§r OA Vanilla
 option.VANILLA_AO.comment=Usa a Oclusão de Ambiente do Minecraft, muito mais rápida que a padrão.
 value.VANILLA_AO.0=Desligado
 value.VANILLA_AO.1=Ligado
 
-option.AO=§a▶§r Oclusão de Ambiente
+option.AO=§6▶§r Oclusão de Ambiente
 value.AO.0=Desligado
 value.AO.1=Ligado
 
-option.AOSTEPS=Qualidade da OA
+option.AOSTEPS=§a▶§r Qualidade da OA
 value.AOSTEPS.2.0=§lMínima
 value.AOSTEPS.3.0=§9§lMuito baixa
 value.AOSTEPS.4.0=§b§lBaixa
@@ -153,7 +167,7 @@ value.AOSTEPS.5.0=§a§lMédia
 value.AOSTEPS.6.0=§e§lAlta
 value.AOSTEPS.7.0=§c§lMuito alta
 value.AOSTEPS.8.0=§4§lExtrema
-value.AOSTEPS.10.0=§5§lMAX
+value.AOSTEPS.10.0=§d§lMAX
 
 option.AO_STRENGTH=Força da OA
 
@@ -167,36 +181,22 @@ value.AA_TYPE.3=§b§lTAA Inteligente
 option.SELECTIVE_TAA=§9▶§r TAA seletivo
 option.SELECTIVE_TAA.comment=Aplica a amostragem do TAA seletivamente para evitar ghosting/artefatos que as entidades/mãos podem produzir.
 
-option.RENDER_SCALE_INT=Modo do §c§lFSR§r
-suffix.RENDER_SCALE_INT=%
-option.RENDER_SCALE_INT.comment=Ajusta a resolução em que o shader é renderizado. §9§lUltra Performance§r é recomendado para 4K. §c§l§oFSR 1§r fará o upscale da imagem.
-
-value.RENDER_SCALE_INT.100=§5§l§oNativo
-value.RENDER_SCALE_INT.85=§4§lUltra Qualidade
-value.RENDER_SCALE_INT.76=§e§lQualidade
-value.RENDER_SCALE_INT.67=§a§lBalanceado
-value.RENDER_SCALE_INT.58=§b§lPerformance
-value.RENDER_SCALE_INT.50=§9§lUltra Performance
-
-screen.FSR_SCREEN=§c§lAMD FidelityFX
-option.FSR=§c§lFSR 1§r
-option.FSR.comment=Ativa §c§lAMD FSR 1§r. Melhora a qualidade da imagem em baixas resoluções. Ative antes de alterar o Modo do §c§lFSR§r.
+option.FXAA=§9▶§r FXAA
 option.FXAA.comment=Ativa FXAA. Muito útil em baixas resoluções.
 
-option.MOTION_BLUR=§b▶§r Desfoque de Movimento
+option.MOTION_BLUR=§6▶§r Desfoque de Movimento
 option.MOTION_BLUR.comment=Ativa o desfoque de movimento.
 
 option.MOTION_BLUR_STRENGTH=Força do desfoque de mov.
-option.MOTION_BLUR_SAMPLES=Qual. do desfoque de mov.
+option.MOTION_BLUR_SAMPLES=§b▶§r Qual. do desfoque de mov.
 option.MOTION_BLUR_SAMPLES.comment=Ajusta a qualidade do desfoque de movimento.
-
 value.MOTION_BLUR_SAMPLES.2.0=§9§lMuito baixa
 value.MOTION_BLUR_SAMPLES.3.0=§b§lBaixa
 value.MOTION_BLUR_SAMPLES.4.0=§a§lMédia
 value.MOTION_BLUR_SAMPLES.5.0=§e§lAlta
 value.MOTION_BLUR_SAMPLES.6.0=§c§lMuito alta
 value.MOTION_BLUR_SAMPLES.7.0=§4§lExtrema
-value.MOTION_BLUR_SAMPLES.8.0=§5§lMAX
+value.MOTION_BLUR_SAMPLES.8.0=§d§lMAX
 
 option.VANILLA_WATER=Água Vanilla
 
@@ -209,18 +209,10 @@ option.WATER_COLOR_SOURCE=Cor da água
 value.WATER_COLOR_SOURCE.0=Esquema do shader
 value.WATER_COLOR_SOURCE.1=Pacote de recursos
 
-option.REFLECTION=Reflexos
-value.REFLECTION.0=Off
-value.REFLECTION.1=On
-
 option.REFRACTION=§9▶§r Refração
 option.REFRACTION.comment=Ativa a distorção da luz na água.
 value.REFRACTION.0=Off
 value.REFRACTION.1=On
-
-option.SSR_TYPE=Tipo do Reflexo
-value.SSR_TYPE.0=Imagem invertida
-value.SSR_TYPE.1=§a§lRaymarching§r
 
 option.SUN_REFLECTION=§b▶§r Reflexo do Sol/Lua
 option.SUN_REFLECTION.comment=Faz o sol e a lua refletirem luz no vidro e na água.
@@ -237,12 +229,11 @@ value.WAVING.0=Não
 value.WAVING.1=Sim
 
 option.CHROMA_ABER=§1▶§r Aberração Cromática
-
 option.CHROMA_ABER_STRENGTH=Força da aberração c.
 
 option.WATER_ABSORPTION=Transparência da água
 option.WATER_ABSORPTION.comment=Define o quanto de luz a água absorve. Baixos valores deixam a água transparente; altos valores a deixam opaca.
-option.WATER_FOG= Neblina da água
+option.WATER_FOG=Neblina da água
 
 option.USE_WATER_TURBULENCE=Força das ondas
 value.USE_WATER_TURBULENCE.-1=Usar do estilo
@@ -251,8 +242,8 @@ value.USE_WATER_TURBULENCE.1=Baixa
 value.USE_WATER_TURBULENCE.2=Média
 value.USE_WATER_TURBULENCE.3=Alta
 
-option.COLOR_SCHEME=§lEsquema de cores
-option.COLOR_SCHEME.comment=New Shoka: Reinterpretação de um clássico (MakeUp). §b§lRealístico+: Cores de céu realistas. LITE Legado: Cores do LITE 3.3. Vanilla: Cores originais. Sombrio: Cores assustadoras. Realístico (Simples): Cores simples. Customizado: Escolha suas cores em efeitos -> cores customizadas. Realístico (Poluição): Simula poluição no ar.
+option.COLOR_SCHEME=§lEsq. de cores
+option.COLOR_SCHEME.comment=New Shoka: Reinterpretação de um clássico (MakeUp). §b§lRealístico+: Cores de céu realistas. LITE Legado: Cores do LITE 3.3. Vanilla: Cores originais. Sombrio: Cores escuras e assustadoras. Realístico (Simples): Cores simples. Customizado: Escolha suas cores em Efeitos -> Cores customizadas. Realístico (Poluição): Realístico, mas simula poluição no ar.
 value.COLOR_SCHEME.1=New Shoka
 value.COLOR_SCHEME.2=§b§lRealístico+
 value.COLOR_SCHEME.3=§6§lLITE Legado
@@ -310,15 +301,15 @@ option.OMNI_TINT_CUSTOM=Matiz Omni
 
 option.AVOID_DARK_LEVEL=Luz mínima
 option.AVOID_DARK_LEVEL.comment=Intensidade de luz mínima (porcentagem).
-value.AVOID_DARK_LEVEL.0.50=BRILHO TOTAL
+value.AVOID_DARK_LEVEL.50.0=BRILHO TOTAL
 
 option.NIGHT_BRIGHT=Brilho da noite
 option.NIGHT_BRIGHT_RANGE=Influência da lua
 option.NIGHT_BRIGHT_RANGE.comment=Controla o quanto o brilho noturno muda de acordo com a fase da lua.
 
 option.V_CLOUDS=§a▶§r Nuvens
-option.V_CLOUDS.comment=Volumétrica estática: Mantêm a forma. Volumétrica dinâmica: Mudam de forma com o tempo. Vanilla: Nuvens originais.
-value.V_CLOUDS.-1=Off
+option.V_CLOUDS.comment=Volumétrica estática: As nuvens mantêm a forma. Volumétrica dinâmica: As nuvens mudam de forma com o tempo (impacto médio no desempenho). Vanilla: Nuvens originais.
+value.V_CLOUDS.-1=Desligado
 value.V_CLOUDS.0=Vanilla + Better Clouds
 value.V_CLOUDS.1=Vol. estática
 value.V_CLOUDS.2=Vol. dinâmica
@@ -328,6 +319,7 @@ option.MOON_MUL=Brilho da lua
 
 option.ASTRO_POWER=Potência do Sol/Lua
 option.ASTRO_POWER.comment=Eleva a cor do sol e da lua pelos valores. 1.0 = padrão.
+prefix.ASTRO_POWER=^
 
 option.CLOUD_DENSITY=Densidade das nuvens
 option.CLOUD_DENSITY.comment=Ajusta a densidade das nuvens. Maior valor = menor densidade.
@@ -351,20 +343,20 @@ option.CLOUD_STEPS_AVG=§e▶§r Qualidade das nuvens
 value.CLOUD_STEPS_AVG.3=§b§lBaixa
 value.CLOUD_STEPS_AVG.4=§a§lMédia
 value.CLOUD_STEPS_AVG.5=§e§lAlta
-value.CLOUD_STEPS_AVG.10=§c▶§r §5§lMAX
+value.CLOUD_STEPS_AVG.10=§c▶§r §d§lMAX
 
 option.CIRRUS_STEPS_AVG=§e▶§r Qualidade das nuv. Cirrus
 value.CIRRUS_STEPS_AVG.3=§b§lBaixa
 value.CIRRUS_STEPS_AVG.4=§a§lMédia
 value.CIRRUS_STEPS_AVG.5=§e§lAlta
-value.CIRRUS_STEPS_AVG.10=§c▶§r §5§lMAX
+value.CIRRUS_STEPS_AVG.10=§c▶§r §d§lMAX
 
 option.SIMPLE_SKY=§b▶§r Tipo do céu
 option.SIMPLE_SKY.comment=Use apenas com o esquema Realístico+, se quiser o céu antigo do LITE.
-value.SIMPLE_SKY.0=§5§lE-LITE 5
+value.SIMPLE_SKY.0=§d§lE-LITE 5
 value.SIMPLE_SKY.1=LITE 4.1
 
-option.BLOOM=§b▶§r Bloom
+option.BLOOM=§6▶§r Bloom
 option.BLOOM.comment=Ativa um desfoque em torno de blocos brilhantes.
 
 option.COLOR_BLINDNESS=Daltonismo
@@ -384,13 +376,13 @@ value.BLOOM_SAMPLES.3.0=§9§lMuito baixa
 value.BLOOM_SAMPLES.4.0=§b§lBaixa
 value.BLOOM_SAMPLES.5.0=§a§lMédia
 value.BLOOM_SAMPLES.6.0=§e§lAlta
-value.BLOOM_SAMPLES.7.0=§c§lMuito alta
-value.BLOOM_SAMPLES.8.0=§5§lMAX
+value.BLOOM_SAMPLES.7.0=§4§lExtrema
+value.BLOOM_SAMPLES.8.0=§d§lMAX
 
-option.BLOOM_STRENGTH=Força do Bloom
-value.BLOOM_STRENGTH.2.0=§5§lMAX
+option.BLOOM_STRENGTH=Força do bloom
+value.BLOOM_STRENGTH.2.0=§d§lMAX
 
-option.BLACK_ENTITY_FIX=Correção entidades pretas
+option.BLACK_ENTITY_FIX=Correção de entidades pretas
 value.BLACK_ENTITY_FIX.0=Não
 value.BLACK_ENTITY_FIX.1=Ligado
 
@@ -404,7 +396,7 @@ value.FOG_ADJUST.8.0=Muito baixa
 value.FOG_ADJUST.4.0=Baixa
 value.FOG_ADJUST.2.0=Média
 value.FOG_ADJUST.1.5=Alta
-value.FOG_ADJUST.1.0=§5§lMAX
+value.FOG_ADJUST.1.0=§d§lMAX
 
 option.NETHER_FOG_DISTANCE=Dist. neblina do Nether
 value.NETHER_FOG_DISTANCE.0=Renderização
@@ -429,7 +421,8 @@ option.MATERIAL_GLOSS=§a▶§r Brilho do Material
 value.MATERIAL_GLOSS.0=Off
 value.MATERIAL_GLOSS.1=Especular
 value.MATERIAL_GLOSS.2=SSR
-option.MATERIAL_GLOSS.comment=Permite refletir luz direta em metais e objetos luminosos, §5§lMAX§r junta Especular com SSR, além de usar §a§lRaymarching§r para maior precisão.
+value.MATERIAL_GLOSS.3=§d§lMAX
+option.MATERIAL_GLOSS.comment=Permite refletir luz direta em metais e objetos luminosos, §d§lMAX§r junta Especular com SSR, além de usar §a§lRaymarching§r para maior precisão.
 
 option.SIMPLE_AUTOEXP=§1▶§r Exposição Simples
 option.SIMPLE_AUTOEXP.comment=Desativa a exposição automática.
@@ -453,6 +446,7 @@ option.FILM_GRAIN.comment=Adiciona granulado de filme à tela.
 
 option.VIGNETTE_FACTOR=Força da vinheta
 option.GRAIN_FACTOR=Força do granulado
+
 option.WIND_FORCE=Força do vento
 
 option.BIOME_SKY=§b▶§r Céu de Bioma
@@ -465,7 +459,7 @@ option.STAR_SLIDER=§a▶§r Estrelas
 option.STAR_SLIDER.comment=Ajusta a qualidade das estrelas.
 value.STAR_SLIDER.0=Off
 value.STAR_SLIDER.1=§b§lVanilla
-value.STAR_SLIDER.2=§5§lMAX
+value.STAR_SLIDER.2=§d§lMAX
 
 option.END_STARS=§9▶§r Estrelas no The End
 option.END_STARS.comment=Ativa estrelas no The End.
@@ -474,7 +468,7 @@ option.STARS_BRIGHTNESS=Brilho das estrelas
 option.STARS_BRIGHTNESS.comment=Multiplicador de brilho das estrelas.
 
 option.STARS_COVERAGE=Cobertura das estrelas
-option.STARS_COVERAGE.comment=Multiplicador de cobertura das estrelas. Só afeta estrelas §5§lMAX§r.
+option.STARS_COVERAGE.comment=Multiplicador de cobertura das estrelas. Só afeta estrelas §d§lMAX§r.
 
 option.CUSTOM_SKYFIX=Correção de céus pers.
 option.CUSTOM_SKYFIX.comment=Corrige as cores dos céus personalizados.
@@ -482,8 +476,8 @@ option.CUSTOM_SKYFIX.comment=Corrige as cores dos céus personalizados.
 option.SANDSTORM=§9▶§r Tempestade de areia
 option.SANDSTORM.comment=Ativa tempestades de areia em biomas áridos.
 
-option.NEAR_FOG=§9▶§r Neblina Próxima
-option.NEAR_FOG.comment=Adiciona uma neblina próxima ao jogador para maior imersão.
+option.NEAR_FOG=§9▶§r Neblina baixa
+option.NEAR_FOG.comment=Adiciona uma neblina baseada na altura para maior imersão.
 
 option.FOG_TINT=Cor da neblina
 option.FOG_TINT.comment=Ajusta a cor da neblina.
@@ -507,14 +501,15 @@ option.SELECTION_LINE=Linha de seleção
 value.SELECTION_LINE.0=Off
 value.SELECTION_LINE.1=Padrão
 value.SELECTION_LINE.2=Branca
-
-option.SELECTION_LINE.comment=Escolhe a cor das linhas de seleção. "Off" as destivam. RGB Faz as linhas de seleção brilharem como LEDs RGB.
+value.SELECTION_LINE.3=RGB
+option.SELECTION_LINE.comment=Escolhe a cor das linhas de seleção. "Off" as desativa. RGB faz as linhas brilharem como LEDs RGB.
 
 option.SEASONS=§b▶§r Estações
 option.SEASONS.comment=Adiciona estações dinâmicas que afetam grama e folhas.
 
 option.SEASON_LENGTH=Duração das estações
 option.SEASON_LENGTH.comment=Duração das estações em dias do jogo.
+suffix.SEASON_LENGTH=ﾠdias
 
 option.TITLE=Título
 option.TITLE.comment=Mostra o título e o perfil quando o shader inicia.
@@ -523,7 +518,7 @@ option.END_PORTAL=§9▶§r Portal do End Customizado
 option.END_PORTAL.comment=Ativa o portal do End renderizado pelo shader.
 
 option.LabPBR=§6▶§r LabPBR
-option.LabPBR.comment=Ativa o suporte ao LabPBR e o aplica aos reflexos dos blocos e à iluminação geral. Ative esta opção para usar POM. (Requer um pacote de recursos compatível com LabPBR).
+option.LabPBR.comment=Ativa o suporte ao LabPBR e aplica aos reflexos dos blocos e à iluminação geral. Ative esta opção para usar POM. (Requer um pacote de recursos compatível com LabPBR).
 option.POM=§e▶§r POM
 option.POM.comment=Também conhecido como Mapeamento de Oclusão por Paralaxe, esta opção ativa o relevo de superfície a partir do LabPBR.
 option.POM_DEPTH=Profundidade do POM
@@ -535,87 +530,75 @@ option.LabEMISSIVE.comment=Ativa as texturas emissivas do LabPBR. Esta opção p
 option.POM_STEPS=§c▶§r Qualidade do POM
 option.SS_SAMPLES=§9▶§r Qualidade da Sombra POM
 
-#Screens
-screen.BASIC_SCREEN=§lBásico ●
-screen.EFFECTS_SCREEN=§lEfeitos ✦
-screen.LIGHTING_SCREEN=§lLuz ☀
-screen.MISC_SCREEN=§lMiscelâneas ✚
-screen.LabPBR=§lMateriais 💎
-
-screen.INFO_SCREEN=§lInfo ?
-screen.INFO_SCREEN.comment= Informações potencialmente úteis.
-
-option.HOVER=Passe o mouse
-option.HOVER.comment=Olá! Aqui você pode encontrar informações sobre os E-LITE shaders!
-value.HOVER.0=
-
-option.VERSION=Info. da Versão
-option.VERSION.comment=Nome: §lE-LITE §rshaders §5§l5.2§r. Build: Beta. Código: §5§lBT52§r. Data: 23 de Novembro 2026. Baseado no MakeUp Ultrafast 9.6.
-value.VERSION.0=
-
-option.PROFILES=Perfis Gráficos
-option.PROFILES.comment=Sem efeitos: Shader puro. Shadowless: Perfis normais com sombras desativadas. Muito baixo - MAX: Aumento progressivo de qualidade e efeitos.
-value.PROFILES.0=
-
-option.STYLES=Estilos
-option.STYLES.comment=Alterne entre Natural (realismo) e Vanilla (estética original).
-value.STYLES.0=
-
 option.PERF_IMPACT=Impacto na Perf.
 option.PERF_IMPACT.comment=§6▶ Variável. §1▶ Zero. §9▶ Muito baixo. §b▶ Baixo. §a▶ Médio. §e▶ Alto. §c▶ Muito alto.
-value.PERF_IMPACT.0=
 
-option.CREDITS=Créditos
-option.CREDITS.comment=Entokito: Modificador e tradutor. Javier Garduño: Criador do MakeUp Ultrafast.
-value.CREDITS.0=
+#Screens
+screen.LIGHTING_SCREEN=§lLuz ☀
+screen.LIGHTING_SCREEN.comment=Defina as opções de iluminação.
 
-# End of info
-
-screen.RENDER_SCREEN=Renderização
-screen.RENDER_SCREEN.comment=Definir opções de renderização.
-
-screen.CAMERA_SCREEN=Câmera
-screen.CAMERA_SCREEN.comment=Definir opções de câmera.
-
-screen.COMPATIBILITY_SCREEN=Compatibilidade
-screen.COMPATIBILITY_SCREEN.comment=Definir opções de compatibilidade.
-
-screen.SHADOWS_SCREEN=Sombras
-screen.SHADOWS_SCREEN.comment=Definir opções de sombras.
-
-screen.BLOOM_SCREEN=Bloom
-screen.BLOOM_SCREEN.comment=Definir opções de Bloom.
-
-screen.AO_SCREEN=Oclusão de Ambiente
-screen.AO_SCREEN.comment=Definir opções de oclusão de ambiente.
-
-screen.WATER_SCREEN=Água
-screen.WATER_SCREEN.comment=Definir opções de água.
-
-screen.POST_SCREEN= Pós-processamento
-screen.POST_SCREEN.comment=Definir opções de pós-processamento.
+screen.SHADOW_SCREEN=Sombras
+screen.SHADOW_SCREEN.comment=Definir opções de sombras.
 
 screen.LIGHT_SCREEN=Luz
 screen.LIGHT_SCREEN.comment=Definir opções de luz.
 
+screen.REFLECTION_SCREEN=Reflexos
+screen.REFLECTION_SCREEN.comment=Defina as opções de reflexos.
+
+screen.AO_SCREEN=Oclusão de Ambiente
+screen.AO_SCREEN.comment=Definir opções de oclusão de ambiente.
+
+screen.WORLD_SCREEN=§lMundo 🌎
+screen.WORLD_SCREEN.comment=Defina as opções do mundo.
+
+screen.SKY_SCREEN=§lCéu ☁
+screen.SKY_SCREEN.comment=Definir opções do céu.
+
 screen.CLOUDS_SCREEN=Sol & Nuvens
 screen.CLOUDS_SCREEN.comment=Definir opções de sol e nuvens.
 
-screen.SKY_SCREEN=Céu
-screen.SKY_SCREEN.comment=Definir opções do céu.
+screen.SUN_MOON_SCREEN=Sol & lua
+screen.SUN_MOON_SCREEN.comment=Defina as opções do sol e da lua.
+
+screen.FOG_SCREEN=§lNeblina ☄
+screen.FOG_SCREEN.comment=Defina as opções de neblina.
+
+screen.WATER_SCREEN=§lÁgua 🌊
+screen.WATER_SCREEN.comment=Definir opções de água.
+
+screen.MATERIALS_SCREEN=§lMateriais 💎
+screen.MATERIALS_SCREEN.comment=Defina as opções de materiais.
+
+screen.POST_SCREEN=§lPós-processamento ✦
+screen.POST_SCREEN.comment=Definir opções de pós-processamento.
+
+screen.BLOOM_SCREEN=Bloom
+screen.BLOOM_SCREEN.comment=Definir opções de Bloom.
 
 screen.MOTION_BLUR_SCREEN=Desfoque de Movimento
 screen.MOTION_BLUR_SCREEN.comment=Definir opções de desfoque de movimento.
 
-screen.ACCESIBILITY_SCREEN=Acessibilidade
-screen.ACCESIBILITY_SCREEN.comment=Definir opções de acessibilidade.
+screen.CAMERA_SCREEN=Câmera
+screen.CAMERA_SCREEN.comment=Definir opções de câmera.
 
-screen.TEXT_RENDER_SCREEN=Desenho de Texto
-screen.TEXT_RENDER_SCREEN.comment=Definir opções do texto renderizado na tela.
+screen.HDR_SCREEN=Cores/Tonemapping
+screen.HDR_SCREEN.comment=Defina as opções de HDR.
+
+screen.OTHERFX_SCREEN=Outros efeitos
+screen.OTHERFX_SCREEN.comment=Defina outros efeitos de pós-processamento.
+
+screen.EXTRAS_SCREEN=§lExtras ✚
+screen.EXTRAS_SCREEN.comment=Defina opções extras.
+
+screen.ACCESSIBILITY_SCREEN=Acessibilidade
+screen.ACCESSIBILITY_SCREEN.comment=Definir opções de acessibilidade.
+
+screen.DEBUG_SCREEN=Depuração
+screen.DEBUG_SCREEN.comment=Defina as opções de depuração e compatibilidade.
 
 screen.CUSTOM_COLORS_SCREEN=Cores Customizadas
 screen.CUSTOM_COLORS_SCREEN.comment=Definir cores customizadas (requer esquema de cores "Customizado").
-
 screen.CUSTOM_COLORS_DAY=Cores customizadas do dia
 screen.CUSTOM_COLORS_SUNSET=Cores customizadas do pôr do sol
 screen.CUSTOM_COLORS_NIGHT=Cores customizadas da noite

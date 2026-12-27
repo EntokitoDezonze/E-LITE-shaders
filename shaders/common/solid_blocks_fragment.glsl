@@ -338,8 +338,9 @@ void main() {
     #endif
 
     if (block_type == 3 && get_sat(pure_block_color.rgb) > 0.1 && pure_block_color.r > 0.5){
-        block_color.rgb = saturate(block_color.rgb, mix(1.8, 1.25, rainStrength));
-        block_color.rgb = saturate(block_color.rgb, mix(0.5, 1.0, min(luma(shadow_c) + rainStrength, 1.0)));
+        block_color.rgb = saturate(block_color.rgb * vec3(1.0, 0.675, 1.0) * 1.15, mix(1.0, 1.25, rainStrength));
+        block_color.rgb = saturate(block_color.rgb, mix(0.3, 0.4, min(luma(shadow_c) + rainStrength, 1.0)));
+        block_color.rgb *= mix(vec3(1.0, 0.7, 0.7) * 1.6, vec3(1.0), min(luma(shadow_c) + rainStrength, 1.0));
         }
 
     if (block_type == 4){

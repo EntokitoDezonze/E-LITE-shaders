@@ -23,6 +23,7 @@ Changelog:
 - 
 
 # General changes:
+- Completly new menu, now, the options are in more intuitive places, making it easier to set them up. (Missing translations in russian)
 - Brewing stand now glows. (Requires emissive materials enabled to work)
 - Daylight color is slight warmer.
 
@@ -32,6 +33,8 @@ Changelog:
 - Fixed some visual issues while using Iris w/ Vulkan.
 - Fixed some copper bulb color issues.
 - Fixed FXAA not working.
+
+## Happy 2027!
 
 Version code: BT52
 

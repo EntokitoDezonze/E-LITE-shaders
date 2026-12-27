@@ -101,7 +101,7 @@ const int colortex0Format = RGB8;
 const int gaux1Format = RGBA8;
 const int gaux2Format = R8;
 const int gaux3Format = R16F;
-const int gaux4Format = RGBA8;
+const int gaux4Format = R11F_G11F_B10F;
 
 const int shadowcolor0Format = RGBA8;
 */
