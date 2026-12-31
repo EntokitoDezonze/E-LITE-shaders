@@ -244,7 +244,7 @@ void main() {
                 l_fact = 7.5; l_pow = 1.0; g_pow = 1.0; g_fact = 5.0; roughness_v = 2.0; reflex_v = 0.25;
             }
         } else if (mc_ex >= 10018 && mc_ex <= 10019) { // Foliage
-            l_fact = (mc_ex == 10018) ? 20.0 : 2.5; l_pow = 1.5; g_pow = 0.5; g_fact = 1.0;
+            l_fact = (mc_ex == 10018) ? 100.0 : 2.5; l_pow = 1.5; g_pow = 0.5; g_fact = 1.0;
         }
         glossParms = vec4(g_fact, g_pow, l_fact, l_pow);
         reflexIndex = reflex_v;

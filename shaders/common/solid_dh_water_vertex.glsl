@@ -62,6 +62,7 @@ varying vec3 low_sky_color;
 varying vec3 pure_hi_sky_color;
 varying vec3 pure_mid_sky_color;
 varying vec3 pure_low_sky_color;
+varying float sunInfluence;
 // == Utility
 #if AA_TYPE > 1
     #include "/src/taa_offset.glsl"

@@ -45,16 +45,16 @@ float dist_ratio;
 
         float heightMul = FOG_LAYER_BOOST * exp(-FOG_H_FALLOFF * max(fragY, 0.0)) * smoothstep(0.0, 0.05, dist_ratio);
 
-        float x = max(0.0, gl_FogFragCoord) * dynamic_density * heightMul * mix(1.0, 6.0, rainStrength) * invFogAdjust;
+        float x = max(0.0, gl_FogFragCoord) * dynamic_density * heightMul * mix(1.0, 7.0, rainStrength) * invFogAdjust;
         float near_fog = 1.0 - exp(-x);
 
-        float hx = gl_FogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 6.0, rainStrength) * invFogAdjust;
+        float hx = gl_FogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 7.0, rainStrength) * invFogAdjust;
         float horizon_fog = clamp(mix(1.0 - exp(-hx), 1.0 - exp(-hx * hx), mix(0.0, -1.0, rainStrength)), 0.0, 1.0);
 
         horizon_fog = mix(horizon_fog, 1.0, smoothstep(0.7, 1.0, clamp(dist_ratio, 0.0, 1.0)));
         fog_adj = max(near_fog, horizon_fog);
     #else
-        float hx = gl_FogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 6.0, rainStrength) * invFogAdjust;
+        float hx = gl_FogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 7.0, rainStrength) * invFogAdjust;
         float horizon_fog = clamp(mix(1.0 - exp(-hx), 1.0 - exp(-hx * hx), mix(0.0, -1.0, rainStrength)), 0.0, 1.0);
 
         fog_adj = mix(horizon_fog, 1.0, smoothstep(0.7, 1.0, clamp(dist_ratio, 0.0, 1.0)));

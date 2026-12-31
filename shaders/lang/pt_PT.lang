@@ -8,12 +8,12 @@ profile.high=§e§lAlto
 profile.extreme=§4§lExtremo
 profile.max=§d§lMAX
 
-profile.comment=Os perfis “Sem sombras” são feitos para máquinas de baixo desempenho, não levando em conta as sombras. Os perfis tradicionais adicionam gradualmente sombras de maior qualidade e efeitos mais avançados. Experimente as opções disponíveis e encontre a melhor combinação para você.
+profile.comment=Os perfis adicionam gradualmente sombras de maior qualidade e efeitos mais avançados. Experimente as opções disponíveis e encontre a melhor combinação para você.
 
 #About
 #############################
 option.ACERCADE=§lE-LITE shaders§r
-option.ACERCADE.comment=Que bom que você está aqui! :). Defina as configurações do Iris/OptiFine nos valores padrão para a melhor experiência. Build: Beta. Data: 27 de dezembro de 2026. Baseado no MakeUp Ultrafast 9.6. Obrigado a tasxatzial e avc1657.
+option.ACERCADE.comment=Que bom que você está aqui! :). Defina as configurações do Iris/OptiFine nos valores padrão para a melhor experiência. Build: Beta. Data: 31 de dezembro de 2026. Baseado no MakeUp Ultrafast 9.6. Obrigado a tasxatzial e avc1657.
 value.ACERCADE.1=§f§lpor Entokito
 value.ACERCADE.2=§9§lpor Entokito
 value.ACERCADE.3=§b§lpor Entokito
@@ -555,8 +555,8 @@ screen.WORLD_SCREEN.comment=Defina as opções do mundo.
 screen.SKY_SCREEN=§lCéu ☁
 screen.SKY_SCREEN.comment=Definir opções do céu.
 
-screen.CLOUDS_SCREEN=Sol & Nuvens
-screen.CLOUDS_SCREEN.comment=Definir opções de sol e nuvens.
+screen.CLOUDS_SCREEN=Nuvens
+screen.CLOUDS_SCREEN.comment=Definir opções das nuvens.
 
 screen.SUN_MOON_SCREEN=Sol & lua
 screen.SUN_MOON_SCREEN.comment=Defina as opções do sol e da lua.

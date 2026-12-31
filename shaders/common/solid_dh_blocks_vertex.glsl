@@ -49,6 +49,7 @@ varying vec4 sub_position;
 varying float fog_adj;
 varying float dist_ratio;
 varying vec3 flat_normal;
+varying float sunInfluence;
 
 // == Utility
 #if AA_TYPE > 1

@@ -3,7 +3,7 @@
  | _|___| |__ | |  | | | _|  (_-| ' \/ _` / _` / -_| '_(_-< |__ \
  |___|  |____|___| |_| |___| /__|_||_\__,_\__,_\___|_| /__/ |___/
                                                                  
-# E-LITE shaders version 5.2 Beta
+# E-LITE shaders version 5.2
 
 MakeUp - Ultrafast original creator: Javier Garduño
 Links:
@@ -20,7 +20,7 @@ Changelog:
 - avc1657
 
 # OVERVIEW
-- 
+- This version features a completely new and more intuitive settings menu, as well as minor changes and bugfixes.
 
 # General changes:
 - Completly new menu, now, the options are in more intuitive places, making it easier to set them up. (Missing translations in russian)
@@ -36,7 +36,7 @@ Changelog:
 
 ## Happy 2027!
 
-Version code: BT52
+Version code: ELT52
 
 Based on MakeUp Ultrafast 9.6
 

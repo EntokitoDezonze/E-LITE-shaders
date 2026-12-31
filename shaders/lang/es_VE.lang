@@ -8,12 +8,12 @@ profile.high=§e§lAlto
 profile.extreme=§4§lExtremo
 profile.max=§d§lMAX
 
-profile.comment=Los perfiles "Sin sombras" están diseñados para equipos de bajo rendimiento. Los perfiles tradicionales añaden gradualmente sombras de alta calidad y efectos avanzados. Por favor, experimente con las opciones para encontrar su mejor configuración.
+profile.comment=Los perfiles añaden gradualmente sombras de alta calidad y efectos avanzados. Por favor, experimente con las opciones para encontrar su mejor configuración.
 
 #Acerca de
 #############################
 option.ACERCADE=§lE-LITE shaders§r
-option.ACERCADE.comment=¡Qué bueno que estás aquí! :). Configura los ajustes de Iris/OptiFine en los valores predeterminados para la mejor experiencia. Build: Beta. Fecha: 27 de diciembre de 2026. Basado en MakeUp Ultrafast 9.6. Gracias a tasxatzial y avc1657.
+option.ACERCADE.comment=¡Qué bueno que estás aquí! :). Configura los ajustes de Iris/OptiFine en los valores predeterminados para la mejor experiencia. Build: Beta. Fecha: 31 de diciembre de 2026. Basado en MakeUp Ultrafast 9.6. Gracias a tasxatzial y avc1657.
 value.ACERCADE.1=§f§lde Entokito
 value.ACERCADE.2=§9§lde Entokito
 value.ACERCADE.3=§b§lde Entokito
@@ -482,7 +482,7 @@ option.HOVER.comment=¡Hola! Aquí encontrarás información sobre E-LITE shader
 value.HOVER.0=
 
 option.VERSION=Info. de versión
-option.VERSION.comment=Nome: §lE-LITE §rshaders §d§l5.2§r. Build: Beta. Código: §d§lBT52§r. Fecha de la versión: 23 de Noviembre 2026. Basado en MakeUp Ultrafast 9.6
+option.VERSION.comment=Nome: §lE-LITE §rshaders §d§l5.2§r. Build: Beta. Código: §d§lELT52§r. Fecha de la versión: 23 de Noviembre 2026. Basado en MakeUp Ultrafast 9.6
 value.VERSION.0=
 
 option.PROFILES=Perfiles gráficos
@@ -530,7 +530,7 @@ screen.POST_SCREEN.comment=Configurar opciones de pos procesamiento
 screen.LIGHT_SCREEN=Iluminación
 screen.LIGHT_SCREEN.comment=Configurar opciones de la iluminación
 
-screen.CLOUDS_SCREEN=Sol y nubes
+screen.CLOUDS_SCREEN=Nubes
 screen.CLOUDS_SCREEN.comment=Configurar opciones de sol y nubes
 
 screen.SKY_SCREEN=Cielo

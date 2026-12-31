@@ -13,7 +13,7 @@ profile.comment=Profiles gradually adds higher-quality shadows and advanced effe
 #About
 #############################
 option.ACERCADE=§lE-LITE shaders§r
-option.ACERCADE.comment=Glad you are here! :). Set Iris/OptiFine settings to default values for the best experience. Build: Beta. Date: December 27th, 2026. Based on MakeUp Ultrafast 9.6. Thanks to tasxatzial and avc1657.
+option.ACERCADE.comment=Glad you are here! :). Set Iris/OptiFine settings to default values for the best experience. Build: Beta. Date: December 31st, 2026. Based on MakeUp Ultrafast 9.6. Thanks to tasxatzial and avc1657.
 value.ACERCADE.1=§f§lby Entokito
 value.ACERCADE.2=§9§lby Entokito
 value.ACERCADE.3=§b§lby Entokito
@@ -609,7 +609,7 @@ option.HOVER.comment=Hi! Here you can find information about E-LITE shaders!
 value.HOVER.0=
 
 option.VERSION=Version info
-option.VERSION.comment=Name: §lE-LITE §rshaders §d§l5.2§r. Build: Beta. Code: §d§lBT52§r. Date: November 23rd, 2026. Based on MakeUp Ultrafast 9.6.
+option.VERSION.comment=Name: §lE-LITE §rshaders §d§l5.2§r. Build: Beta. Code: §d§lELT52§r. Date: November 23rd, 2026. Based on MakeUp Ultrafast 9.6.
 value.VERSION.0=
 
 option.PROFILES=Graphic profiles

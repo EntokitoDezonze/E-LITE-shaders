@@ -98,7 +98,7 @@ Javier Garduño - GNU Lesser General Public License v3.0
 // Other constants
 #define ZENITH_SKY_RAIN_COLOR vec3(0.52, 0.61, 0.74)
 #define HORIZON_SKY_RAIN_COLOR vec3(0.498, 0.5804, 0.6863)
-#define LIGHT_RAIN_COLOR vec3(0.425, 0.56, 0.79)
+#define LIGHT_RAIN_COLOR vec3(0.425, 0.56, 0.79) * 1.25
 
 // Style (Default or Vanilla)
 #define STYLE 1 // [1 2]
@@ -290,7 +290,7 @@ Javier Garduño - GNU Lesser General Public License v3.0
   #define PIXEL_SIZE ((viewHeight + viewWidth) / 750) // <- ALWAYS WILL HAVE PRORPOTIONAL PIXEL SIZE
 #endif
 
-// Information Utils E-LITE shaders BT52
+// Information Utils E-LITE shaders ELT52
 #define HOVER 0 // [0]
 #define VERSION 0 // [0]
 #define PROFILES 0 // [0]

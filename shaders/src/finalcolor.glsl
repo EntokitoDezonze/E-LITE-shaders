@@ -40,7 +40,7 @@
 
         float fogmix;
         #if defined DISTANT_HORIZONS || defined VOXY
-            fogmix = pow(fog_adj, 32.0);
+            fogmix = pow(fog_adj, 10.0);
         #else
             fogmix = fog_adj * fog_adj * fog_adj;
         #endif

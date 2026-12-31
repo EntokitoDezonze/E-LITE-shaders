@@ -8,12 +8,12 @@ profile.high=§e§lAlto
 profile.extreme=§4§lExtremo
 profile.max=§d§lMAX
 
-profile.comment=Los perfiles "Sin sombras" están diseñados para equipos de bajo rendimiento, sin tener en cuenta las sombras. Los perfiles tradicionales añaden gradualmente sombras de mayor calidad y efectos más avanzados. Experimenta con las opciones disponibles para encontrar la mejor combinación para ti.
+profile.comment=Los perfiles añaden gradualmente sombras de mayor calidad y efectos más avanzados. Experimenta con las opciones disponibles para encontrar la mejor combinación para ti.
 
 #Acerca de
 #############################
 option.ACERCADE=§lE-LITE shaders§r
-option.ACERCADE.comment=¡Qué bueno que estás aquí! :). Configura los ajustes de Iris/OptiFine en los valores predeterminados para la mejor experiencia. Build: Beta. Fecha: 27 de diciembre de 2026. Basado en MakeUp Ultrafast 9.6. Gracias a tasxatzial y avc1657.
+option.ACERCADE.comment=¡Qué bueno que estás aquí! :). Configura los ajustes de Iris/OptiFine en los valores predeterminados para la mejor experiencia. Build: Beta. Fecha: 31 de diciembre de 2026. Basado en MakeUp Ultrafast 9.6. Gracias a tasxatzial y avc1657.
 value.ACERCADE.1=§f§lde Entokito
 value.ACERCADE.2=§9§lde Entokito
 value.ACERCADE.3=§b§lde Entokito
@@ -557,7 +557,7 @@ screen.WORLD_SCREEN.comment=Define las opciones del mundo.
 screen.SKY_SCREEN=§lCielo ☁
 screen.SKY_SCREEN.comment=Define las opciones del cielo.
 
-screen.CLOUDS_SCREEN=Sol y nubes
+screen.CLOUDS_SCREEN=Nubes
 screen.CLOUDS_SCREEN.comment=Define las opciones de nubes.
 
 screen.SUN_MOON_SCREEN=Sol y luna

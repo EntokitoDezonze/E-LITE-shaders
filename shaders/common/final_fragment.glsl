@@ -186,7 +186,7 @@ void main() {
     #ifdef CHROMA_ABER
         vec3 block_color = color_aberration();
         #if defined FXAA && !defined PS1_LIKE
-            block_color = fxaa311(block_color, 6, pixelUV);
+            block_color = fxaa311(block_color, 4, pixelUV);
         #endif
     #else
        vec3 block_color = texture2DLod(colortex1, pixelUV, 0.0).rgb;

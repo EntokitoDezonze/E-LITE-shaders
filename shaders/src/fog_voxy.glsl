@@ -47,13 +47,13 @@ float nearFogVoxy = 0.0;
         float x = max(0.0, fogFragCoord) * densityMul * heightMul;
         nearFogVoxy = 1.0 - exp(-x);
 
-        float hx = fogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 6.0, rainStrength) * invFogAdjust;
+        float hx = fogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 7.0, rainStrength) * invFogAdjust;
         float horizon_fog = clamp(mix(1.0 - exp(-hx), 1.0 - exp(-hx * hx), mix(0.0, -1.0, rainStrength)), 0.0, 1.0);
 
         horizon_fog = mix(horizon_fog, 1.0, smoothstep(0.7, 1.0, clamp(dist_ratio, 0.0, 1.0)));
         float frogAdjust = max(nearFogVoxy, horizon_fog);
     #else
-        float hx = fogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 6.0, rainStrength) * invFogAdjust;
+        float hx = fogFragCoord * dynamic_density * fog_density_coeff * mix(1.0, 7.0, rainStrength) * invFogAdjust;
         float horizon_fog = clamp(mix(1.0 - exp(-hx), 1.0 - exp(-hx * hx), mix(0.0, -1.0, rainStrength)), 0.0, 1.0);
 
         float frogAdjust = mix(horizon_fog, 1.0, smoothstep(0.7, 1.0, clamp(dist_ratio, 0.0, 1.0)));

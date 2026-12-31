@@ -1,5 +1,11 @@
 #ifdef FOG_ACTIVE
-    float fogmix = pow(fog_adj, 32.0);
+    float fogmix = pow(fog_adj, 10.0);
+#endif
+
+#if (VOL_LIGHT == 0 && V_CLOUDS > 0)
+    float fogInfluence = dayBF(mix(1.0, 1.333, pow(sunInfluence, 0.333)), mix(1.01, 1.333, pow(sunInfluence, 0.333)), 1.0);
+#else
+    float fogInfluence = dayBF(mix(1.0, 1.11, fastpow(sunInfluence, 6.0)), 1.0, 1.0);
 #endif
 
 #if defined DH_WATER
@@ -18,7 +24,7 @@
             fogColorMod = mix(fogColorMod, saturate(fogColorMod * vec3(0.8, 0.975, 1.0) * dayBF(0.8, 0.5, 0.6), 0.5), rainStrength);
             
             vec3 fog_texture = mix(fogColorMod, texture2D(gaux4, gl_FragCoord.xy * vec2(pixelSizeX, pixelSizeY)).rgb, fogmix);
-            block_color.rgb = mix(block_color.rgb, fog_texture, fog_adj);
+            block_color.rgb = mix(block_color.rgb, fog_texture * fogInfluence, fog_adj);
         }
     #endif
 #elif defined NETHER
