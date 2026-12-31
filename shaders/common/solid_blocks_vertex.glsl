@@ -219,6 +219,10 @@ void main() {
         else if (heldItemId == 9023 || heldItemId2 == 9023) temp_emitter = 39.0;
         else if (heldItemId == 9024 || heldItemId2 == 9024) temp_emitter = 40.0;
 
+        // Brewing stand
+        else if (mc_ex == 9025) temp_emitter = 41.0;
+        else if (heldItemId == 9025 || heldItemId2 == 9025) temp_emitter = 42.0;
+
         emitter_v = temp_emitter;
     #endif
 
@@ -240,7 +244,7 @@ void main() {
                 l_fact = 7.5; l_pow = 1.0; g_pow = 1.0; g_fact = 5.0; roughness_v = 2.0; reflex_v = 0.25;
             }
         } else if (mc_ex >= 10018 && mc_ex <= 10019) { // Foliage
-            l_fact = (mc_ex == 10018) ? 20.0 : 2.5; l_pow = 1.5; g_pow = 0.5; g_fact = 1.0;
+            l_fact = (mc_ex == 10018) ? 100.0 : 2.5; l_pow = 1.5; g_pow = 0.5; g_fact = 1.0;
         }
         glossParms = vec4(g_fact, g_pow, l_fact, l_pow);
         reflexIndex = reflex_v;

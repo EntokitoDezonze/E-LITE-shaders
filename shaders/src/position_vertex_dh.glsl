@@ -12,7 +12,7 @@ gl_Position = dhProjection * gbufferModelView * position;
 #endif
 
 // Fog intensity calculation
-float fog_density_coeff = dayBF(
+float fog_density_coeff = dayBFlgcy(
     FOG_SUNSET,
     FOG_DAY,
     FOG_NIGHT

@@ -35,7 +35,7 @@ float ix15 = ix8 * ix4 * ix2 * ix;
 #endif
 
 #ifdef DYN_HAND_LIGHT
-    if ((heldItemId >= 0 && heldItemId != 9016) || (heldItemId2 >= 0 && heldItemId2 != 9016)) {
+    if ((heldItemId >= 0 && heldItemId != 9016 && heldItemId != 9025) || (heldItemId2 >= 0 && heldItemId2 != 9016 && heldItemId != 9025)) {
         float h_off = ((heldItemId >= 9019 && heldItemId <= 11001) || (heldItemId2 >= 9019 && heldItemId2 <= 11001)) ? 0.0 : 0.333;
         float h_off2 = (heldItemId == 11002 || heldItemId2 == 11002) ? 0.0 : 0.166;
         float h_dist = clamp(1.0 - (gl_FogFragCoord * 0.0666 + (h_off + h_off2) * 0.25), 0.0, 1.0);

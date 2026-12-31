@@ -124,7 +124,7 @@ void voxy_emitFragment(VoxyFragmentParameters parameters) {
     #endif
 
     vec4 blockColor = parameters.sampledColour * tintColor;
-    blockColor.rgb = saturate(blockColor.rgb, mix(1.0, 0.8, rainStrength));
+    blockColor.rgb = saturate(blockColor.rgb, mix(1.0, 0.75, rainStrength));
 
     float block_luma = luma(blockColor.rgb);
 

@@ -38,7 +38,7 @@ uniform int moonPhase;
 #elif COLOR_SCHEME == 2  // LITE Realistic Plus (3 color layers)
     #define OMNI_TINT 0.5
     #define LIGHT_SUNSET_COLOR vec3(0.75, 0.375, 0.2025)
-    #define LIGHT_DAY_COLOR vec3(1.075, 1.0, 0.95) * 1.1
+    #define LIGHT_DAY_COLOR vec3(1.125, 1.0, 0.9) * 1.1
     #define LIGHT_NIGHT_COLOR vec3(0.02, 0.025, 0.04) * NIGHT_BRIGHT_PHASE
     
     #if SIMPLE_SKY == 0 // E-LITE 5

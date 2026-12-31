@@ -1,28 +1,25 @@
-z#Profiles American English # Review by tasxatzial
+#Profiles American English # Review by tasxatzial
 ############################
 profile.no_effects=§lMinimum
-profile.shadowless_low=§lShadowless §b§lLow
-profile.shadowless_medium=§lShadowless §a§lMedium
-profile.shadowless_high=§lShadowless §5§lMAX
 profile.very_low=§9§lVery Low
 profile.low=§b§lLow
 profile.medium=§a§lMedium (Default)
 profile.high=§e§lHigh
 profile.extreme=§4§lExtreme
-profile.max=§5§lMAX
+profile.max=§d§lMAX
 
-profile.comment=The "Shadowless" profiles are designed for low-performance machines, disregarding shadows. Traditional profiles gradually add higher-quality shadows and advanced effects. Please experiment with the available options to find the best combination for you.
+profile.comment=Profiles gradually adds higher-quality shadows and advanced effects. Please experiment with the available options to find the best combination for you.
 
 #About
 #############################
-option.ACERCADE=§lE-LITE§r by §lEntokito
-option.ACERCADE.comment=Thanks for using this shader! :). Set Iris or OptiFine native quality controls to normal or default values for better quality. Modified by: @Entokito, revision on this language by tasxatzial.
-value.ACERCADE.1=§f§lELT515
-value.ACERCADE.2=§9§lELT515
-value.ACERCADE.3=§b§lELT515
-value.ACERCADE.4=§a§lELT515
-value.ACERCADE.5=§e§lELT515
-value.ACERCADE.6=§5§lELT515
+option.ACERCADE=§lE-LITE shaders§r
+option.ACERCADE.comment=Glad you are here! :). Set Iris/OptiFine settings to default values for the best experience. Build: Beta. Date: December 31st, 2026. Based on MakeUp Ultrafast 9.6. Thanks to tasxatzial and avc1657.
+value.ACERCADE.1=§f§lby Entokito
+value.ACERCADE.2=§9§lby Entokito
+value.ACERCADE.3=§b§lby Entokito
+value.ACERCADE.4=§a§lby Entokito
+value.ACERCADE.5=§e§lby Entokito
+value.ACERCADE.6=§d§lby Entokito
 
 #Style
 option.STYLE=§lStyle
@@ -70,7 +67,7 @@ suffix.BLUE=x
 suffix.EXPOSURE=x
 
 option.RAYMARCH_STEPS=§a▶§r Raymarch ray amount
-value.RAYMARCH_STEPS.10=§5§lMAX
+value.RAYMARCH_STEPS.10=§d§lMAX
 option.RAYMARCH_STEPS.comment=Adjusts the amount of rays in §a§lRaymarching§r. More rays = higher quality. Lowering this setting can improve performance.
 
 option.TONEMAPPING=Tonemap operator
@@ -104,7 +101,7 @@ value.SHADOW_DISTANCE_SLIDER.4=§a§lMedium §0§a(8 cks)
 value.SHADOW_DISTANCE_SLIDER.5=§a§lMedium §0§a(10 cks)
 value.SHADOW_DISTANCE_SLIDER.6=§e§lHigh §0§e(12 cks)
 value.SHADOW_DISTANCE_SLIDER.7=§4§lExtreme §0§4(14 cks)
-value.SHADOW_DISTANCE_SLIDER.8=§5§lMAX §0§5(16 cks)
+value.SHADOW_DISTANCE_SLIDER.8=§d§lMAX §0§d(16 cks)
 
 option.SHADOW_QTY_SLIDER=§c▶§r Shadow qty.
 option.SHADOW_QTY_SLIDER.comment=Choose carefully, as this option has a high performance impact. Medium is the balance between quality and performance.
@@ -114,7 +111,7 @@ value.SHADOW_QTY_SLIDER.2=§b§lLow
 value.SHADOW_QTY_SLIDER.3=§a§lMedium
 value.SHADOW_QTY_SLIDER.4=§e§lHigh
 value.SHADOW_QTY_SLIDER.5=§4§lExtreme
-value.SHADOW_QTY_SLIDER.6=§5§lMAX
+value.SHADOW_QTY_SLIDER.6=§d§lMAX
 
 option.SHADOW_LOCK=Pixel-Locked shadows
 value.SHADOW_LOCK.0=Off
@@ -137,6 +134,7 @@ value.SHADOW_TYPE.1=Filtered
 value.SHADOW_TYPE.2=Upscaled
 
 option.SHADOW_BLUR=Shadow blur intensity
+suffix.SHADOW_BLUR=x
 
 option.COLORED_SHADOW=§b▶§r Colored shadows
 option.COLORED_SHADOW.comment=Enables colored shadows for tinted glass and ice. (Required for caustics).
@@ -157,13 +155,13 @@ value.GODRAY_STEPS.3=§b§lLow
 value.GODRAY_STEPS.4=§a§lMedium
 value.GODRAY_STEPS.5=§e§lHigh
 value.GODRAY_STEPS.6=§4§lExtreme
-value.GODRAY_STEPS.7=§5§lMAX
+value.GODRAY_STEPS.7=§d§lMAX
 
 option.DOF=§a▶§r Depth of field
 option.DOF.comment=Enables Depth of Field based blur. Medium performance impact.
 
 option.DOF_STRENGTH=DoF strength
-value.DOF_STRENGTH.1.0=§5§lMAX
+value.DOF_STRENGTH.1.0=§d§lMAX
 
 option.DOF_SAMPLES_FACTOR=DoF samples factor
 
@@ -172,11 +170,11 @@ option.VANILLA_AO.comment=Uses Minecraft's ambient occlusion; much faster than s
 value.VANILLA_AO.0=Off
 value.VANILLA_AO.1=On
 
-option.AO=§a▶§r Ambient occlusion
+option.AO=§6▶§r Ambient occlusion
 value.AO.0=Off
 value.AO.1=On
 
-option.AOSTEPS=AO sample pairs
+option.AOSTEPS=§a▶§r AO sample pairs
 value.AOSTEPS.2.0=§lMinimum
 value.AOSTEPS.3.0=§9§lVery low
 value.AOSTEPS.4.0=§b§lLow
@@ -184,7 +182,7 @@ value.AOSTEPS.5.0=§a§lMedium
 value.AOSTEPS.6.0=§e§lHigh
 value.AOSTEPS.7.0=§c§lVery high
 value.AOSTEPS.8.0=§4§lExtreme
-value.AOSTEPS.10.0=§5§lMAX
+value.AOSTEPS.10.0=§d§lMAX
 
 option.AO_STRENGTH=AO strength
 suffix.AO_STRENGTH=x
@@ -203,7 +201,7 @@ option.RENDER_SCALE_INT=§c§lFSR§r mode
 suffix.RENDER_SCALE_INT=%
 option.RENDER_SCALE_INT.comment=Adjusts the rendering resolution. 50% scale is recommended for 4K. §c§l§oFSR 1§r will upscale the image on low resolutions.
 
-value.RENDER_SCALE_INT.100=§5§l§oNative
+value.RENDER_SCALE_INT.100=§d§l§oNative
 value.RENDER_SCALE_INT.85=§4§lUltra quality
 value.RENDER_SCALE_INT.76=§e§lQuality
 value.RENDER_SCALE_INT.67=§a§lBalanced
@@ -213,14 +211,17 @@ value.RENDER_SCALE_INT.50=§9§lUltra Performance
 screen.FSR_SCREEN=§c§lAMD FidelityFX
 option.FSR=§c§lFSR 1§r
 option.FSR.comment=Enables §c§lAMD FSR 1§r; improves image quality when render scale is low. Enable this before reducing render scale.
+# Dear fsr 😭
+
 option.FXAA=§9▶§r FXAA
 option.FXAA.comment=Enables FXAA; helpful on low render scales.
 
-option.MOTION_BLUR=§b▶§r Motion blur
+option.MOTION_BLUR=§6▶§r Motion blur
 option.MOTION_BLUR.comment=Enables motion blur.
 
 option.MOTION_BLUR_STRENGTH=Motion blur strength
-option.MOTION_BLUR_SAMPLES=Motion blur samples
+suffix.MOTION_BLUR_STRENGTH=x
+option.MOTION_BLUR_SAMPLES=§b▶§r Motion blur quality
 option.MOTION_BLUR_SAMPLES.comment=Adjusts the quality of motion blur.
 
 value.MOTION_BLUR_SAMPLES.2.0=§9§lVery low
@@ -229,7 +230,7 @@ value.MOTION_BLUR_SAMPLES.4.0=§a§lMedium
 value.MOTION_BLUR_SAMPLES.5.0=§e§lHigh
 value.MOTION_BLUR_SAMPLES.6.0=§c§lVery high
 value.MOTION_BLUR_SAMPLES.7.0=§4§lExtreme
-value.MOTION_BLUR_SAMPLES.8.0=§5§lMAX
+value.MOTION_BLUR_SAMPLES.8.0=§d§lMAX
 
 option.VANILLA_WATER=Vanilla-like water
 
@@ -395,20 +396,20 @@ option.CLOUD_STEPS_AVG=§e▶§r Cloud quality
 value.CLOUD_STEPS_AVG.3=§b§lLow
 value.CLOUD_STEPS_AVG.4=§a§lMedium
 value.CLOUD_STEPS_AVG.5=§e§lHigh
-value.CLOUD_STEPS_AVG.10=§c▶§r §5§lMAX
+value.CLOUD_STEPS_AVG.10=§c▶§r §d§lMAX
 
 option.CIRRUS_STEPS_AVG=§e▶§r Cirrus quality
 value.CIRRUS_STEPS_AVG.3=§b§lLow
 value.CIRRUS_STEPS_AVG.4=§a§lMedium
 value.CIRRUS_STEPS_AVG.5=§e§lHigh
-value.CIRRUS_STEPS_AVG.10=§c▶§r §5§lMAX
+value.CIRRUS_STEPS_AVG.10=§c▶§r §d§lMAX
 
 option.SIMPLE_SKY=§b▶§r Sky type
 option.SIMPLE_SKY.comment=Use only with Realistic+ color scheme, for the old LITE sky or to improve performance.
-value.SIMPLE_SKY.0=§5§lE-LITE 5
+value.SIMPLE_SKY.0=§d§lE-LITE 5
 value.SIMPLE_SKY.1=LITE 4.1
 
-option.BLOOM=§b▶§r Bloom
+option.BLOOM=§6▶§r Bloom
 option.BLOOM.comment=Enables a blur around bright blocks.
 
 option.COLOR_BLINDNESS=Color blindness
@@ -429,16 +430,17 @@ value.BLOOM_SAMPLES.4.0=§b§lLow
 value.BLOOM_SAMPLES.5.0=§a§lMedium
 value.BLOOM_SAMPLES.6.0=§e§lHigh
 value.BLOOM_SAMPLES.7.0=§4§lExtreme
-value.BLOOM_SAMPLES.8.0=§5§lMAX
+value.BLOOM_SAMPLES.8.0=§d§lMAX
 
 option.BLOOM_STRENGTH=Bloom strength
-value.BLOOM_STRENGTH.2.0=§5§lMAX
+suffix.BLOOM_STRENGTH=x
+value.BLOOM_STRENGTH.2.0=§d§lMAX
 
 option.BLACK_ENTITY_FIX=Black entity BUGFIX
 value.BLACK_ENTITY_FIX.0=Off
 value.BLACK_ENTITY_FIX.1=On
 
-option.FOG_ACTIVE=§9▶§r Fog enabled
+option.FOG_ACTIVE=§9▶§r Fog
 option.FOG_ACTIVE.comment=Enables fog.
 
 option.FOG_ADJUST=Fog intensity
@@ -448,7 +450,7 @@ value.FOG_ADJUST.8.0=Very low
 value.FOG_ADJUST.4.0=Low
 value.FOG_ADJUST.2.0=Medium
 value.FOG_ADJUST.1.5=High
-value.FOG_ADJUST.1.0=§5§lMAX
+value.FOG_ADJUST.1.0=§d§lMAX
 
 option.NETHER_FOG_DISTANCE=Nether fog distance
 value.NETHER_FOG_DISTANCE.0=Render Distance
@@ -473,8 +475,8 @@ option.MATERIAL_GLOSS=§a▶§r Block reflection
 value.MATERIAL_GLOSS.0=Off
 value.MATERIAL_GLOSS.1=Specular
 value.MATERIAL_GLOSS.2=SSR
-value.MATERIAL_GLOSS.3=§5§lMAX
-option.MATERIAL_GLOSS.comment=Adds reflections on some blocks like metals. SSR mode uses a very fast but inaccurate method. §5§lMAX§r merges Specular and SSR and uses §a§lRaymarching§r for more accurate results.
+value.MATERIAL_GLOSS.3=§d§lMAX
+option.MATERIAL_GLOSS.comment=Adds reflections on some blocks like metals. SSR mode uses a very fast but inaccurate method. §d§lMAX§r merges Specular and SSR and uses §a§lRaymarching§r for more accurate results.
 
 option.SIMPLE_AUTOEXP=§1▶§r Simpler exposure
 option.SIMPLE_AUTOEXP.comment=Turns off automatic exposure.
@@ -499,7 +501,8 @@ option.GRAIN_FACTOR=Grain force
 suffix.GRAIN_FACTOR=x
 suffix.VIGNETTE_FACTOR=x
 
-option.WIND_FORCE= Wind intensity
+option.WIND_FORCE=Wind intensity
+suffix.WIND_FORCE=x
 
 option.BIOME_SKY=§b▶§r Biome Sky
 option.BIOME_SKY.comment=Changes sky colors in certain biomes. (Only works on Realistic+ and Cursed schemes).
@@ -508,10 +511,10 @@ option.BIOME_FOG=§b▶§r Biome Fog
 option.BIOME_FOG.comment=Makes fog denser in certain biomes.
 
 option.STAR_SLIDER=§a▶§r Stars
-option.STAR_SLIDER.comment=Adjusts star quality. §5§lMAX§r may affect performance based on resolution.
+option.STAR_SLIDER.comment=Adjusts star quality. §d§lMAX§r may affect performance based on resolution.
 value.STAR_SLIDER.0=Off
 value.STAR_SLIDER.1=§b§lVanilla
-value.STAR_SLIDER.2=§5§lMAX
+value.STAR_SLIDER.2=§d§lMAX
 
 option.END_STARS=§9▶§r End stars
 option.END_STARS.comment=Enables stars in The End.
@@ -521,7 +524,7 @@ option.STARS_BRIGHTNESS.comment=Brightness multiplier of stars.
 suffix.STARS_BRIGHTNESS=x
 
 option.STARS_COVERAGE=Stars coverage
-option.STARS_COVERAGE.comment=Coverage multiplier of stars. Only affects §5§lMAX§r stars.
+option.STARS_COVERAGE.comment=Coverage multiplier of stars. Only affects §d§lMAX§r stars.
 suffix.STARS_COVERAGE=x
 
 option.CUSTOM_SKYFIX=Custom skies fix
@@ -530,8 +533,8 @@ option.CUSTOM_SKYFIX.comment=Fixes the colors of custom skies.
 option.SANDSTORM=§9▶§r Sandstorm
 option.SANDSTORM.comment=Enables sandstorms in arid biomes. (Requires Biome Fog).
 
-option.NEAR_FOG=§9▶§r Near fog
-option.NEAR_FOG.comment=Adds fog near the player to increase depth and immersion.
+option.NEAR_FOG=§9▶§r Ground fog
+option.NEAR_FOG.comment=Adds fog based on height to increase depth and immersion.
 
 option.FOG_TINT=Fog tint
 option.FOG_TINT.comment=Adjusts fog tint color.
@@ -565,6 +568,7 @@ option.SEASONS.comment=Adds dynamic seasons affecting grass and foliage.
 
 option.SEASON_LENGTH=Seasons length
 option.SEASON_LENGTH.comment=Sets season length in game days.
+suffix.SEASON_LENGTH=ﾠdays
 
 option.TITLE=Title
 option.TITLE.comment=Shows the title and profile when the shader starts.
@@ -605,7 +609,7 @@ option.HOVER.comment=Hi! Here you can find information about E-LITE shaders!
 value.HOVER.0=
 
 option.VERSION=Version info
-option.VERSION.comment=Name: §lE-LITE §rshaders §5§l5.1.5§r. Build: Release. Code: §5§lELT515§r. Date: November 23rd, 2026. Based on MakeUp Ultrafast 9.6.
+option.VERSION.comment=Name: §lE-LITE §rshaders §d§l5.2§r. Build: Beta. Code: §d§lELT52§r. Date: November 23rd, 2026. Based on MakeUp Ultrafast 9.6.
 value.VERSION.0=
 
 option.PROFILES=Graphic profiles
@@ -621,51 +625,72 @@ option.PERF_IMPACT.comment=§6▶ Variable. §1▶ Zero. §9▶ Very low. §b▶
 value.PERF_IMPACT.0=
 
 option.CREDITS=Credits
-option.CREDITS.comment=Entokito: Modifier and translator. Javier Garduño: Creator of MakeUp Ultrafast.
+option.CREDITS.comment=Entokito: Modifier and translator. Javier Garduño: Creator of MakeUp Ultrafast. tasxatzial and avc1657: Beta testers.
 value.CREDITS.0=
 
 # End of info
-screen.RENDER_SCREEN=Rendering
-screen.RENDER_SCREEN.comment=Set render options.
+screen.LIGHTING_SCREEN=§lLighting ☀
+screen.LIGHTING_SCREEN.comment=Set lighting options.
 
-screen.CAMERA_SCREEN=Camera
-screen.CAMERA_SCREEN.comment=Set camera options.
-
-screen.COMPATIBILITY_SCREEN=Compatibility
-screen.COMPATIBILITY_SCREEN.comment=Set compatibility options.
-
-screen.SHADOWS_SCREEN=Shadows
-screen.SHADOWS_SCREEN.comment=Set shadows options.
-
-screen.BLOOM_SCREEN=Bloom
-screen.BLOOM_SCREEN.comment=Set Bloom options.
-
-screen.AO_SCREEN=Ambient occlusion
-screen.AO_SCREEN.comment=Set ambient occlusion options.
-
-screen.WATER_SCREEN=Water
-screen.WATER_SCREEN.comment=Set water options.
-
-screen.POST_SCREEN= Post effects
-screen.POST_SCREEN.comment=Set post-processing options.
+screen.SHADOW_SCREEN=Shadows
+screen.SHADOW_SCREEN.comment=Set shadows options.
 
 screen.LIGHT_SCREEN=Light
 screen.LIGHT_SCREEN.comment=Set light options.
 
-screen.CLOUDS_SCREEN=Sun & clouds
-screen.CLOUDS_SCREEN.comment=Set sun and clouds options.
+screen.REFLECTION_SCREEN=Reflections
+screen.REFLECTION_SCREEN.comment=Set reflection options.
 
-screen.SKY_SCREEN=Sky
+screen.AO_SCREEN=Ambient occlusion
+screen.AO_SCREEN.comment=Set ambient occlusion options.
+
+screen.WORLD_SCREEN=§lWorld 🌎
+screen.WORLD_SCREEN.comment=Set world options.
+
+screen.SKY_SCREEN=§lSky ☁
 screen.SKY_SCREEN.comment=Set sky options.
+
+screen.CLOUDS_SCREEN=Clouds
+screen.CLOUDS_SCREEN.comment=Set cloud options.
+
+screen.SUN_MOON_SCREEN=Sun & moon
+screen.SUN_MOON_SCREEN.comment=Set sun and moon options.
+
+screen.FOG_SCREEN=§lFog ☄
+screen.FOG_SCREEN.comment=Set fog options.
+
+screen.WATER_SCREEN=§lWater 🌊
+screen.WATER_SCREEN.comment=Set water options.
+
+screen.MATERIALS_SCREEN=§lMaterials 💎
+screen.MATERIALS_SCREEN.comment=Set material options.
+
+screen.POST_SCREEN=§lPost-processing ✦
+screen.POST_SCREEN.comment=Set post-processing options.
+
+screen.BLOOM_SCREEN=Bloom
+screen.BLOOM_SCREEN.comment=Set Bloom options.
 
 screen.MOTION_BLUR_SCREEN=Motion blur
 screen.MOTION_BLUR_SCREEN.comment=Set motion blur options.
 
-screen.ACCESIBILITY_SCREEN=Accessibility
-screen.ACCESIBILITY_SCREEN.comment=Set accessibility options.
+screen.CAMERA_SCREEN=Camera
+screen.CAMERA_SCREEN.comment=Set camera options.
 
-screen.TEXT_RENDER_SCREEN=Text render
-screen.TEXT_RENDER_SCREEN.comment=Set text rendering options.
+screen.HDR_SCREEN=Colors/Tonemap
+screen.HDR_SCREEN.comment=Set HDR options.
+
+screen.OTHERFX_SCREEN=Other effects
+screen.OTHERFX_SCREEN.comment=Set other post-processing effects.
+
+screen.EXTRAS_SCREEN=§lExtras ✚
+screen.EXTRAS_SCREEN.comment=Set extra options.
+
+screen.ACCESSIBILITY_SCREEN=Accessibility
+screen.ACCESSIBILITY_SCREEN.comment=Set accessibility options.
+
+screen.DEBUG_SCREEN=Debug
+screen.DEBUG_SCREEN.comment=Set debug and compatibility options.
 
 screen.CUSTOM_COLORS_SCREEN=Custom colors
 screen.CUSTOM_COLORS_SCREEN.comment=Set custom colors (requires "Custom" color scheme).

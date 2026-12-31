@@ -31,6 +31,7 @@ varying vec4 position;
 varying vec4 sub_position;
 varying float fog_adj;
 varying float dist_ratio;
+varying float sunInfluence;
 
 // == Utility
 #include "/lib/luma.glsl"
@@ -67,8 +68,8 @@ void main() {
     synth_pos = floor(synth_pos + 0.01);
     float synth_noise = (hash13(synth_pos) - 0.5) * 0.1;
     block_color.rgb += vec3(synth_noise);
-    block_color.rgb = clamp(block_color.rgb * 0.9, vec3(0.0), vec3(1.0));
-    block_color.rgb = saturate(block_color.rgb, mix(1.0, 0.8, rainStrength));
+    block_color.rgb = clamp(block_color.rgb, vec3(0.0), vec3(1.0));
+    block_color.rgb = saturate(block_color.rgb, mix(1.0, 0.75, rainStrength));
     float block_luma = luma(tint_color.rgb);
 
     vec3 final_candle_color = candle_color;

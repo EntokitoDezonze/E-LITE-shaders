@@ -76,7 +76,7 @@ float dist_ratio, visible_sky, sunInfluence, roughness;
 float ore_type_f, emitter_type_f, isGrass;
 float reflex_index2;
 vec3 final_candle_color;
-lowp vec4 pure_block_color; 
+vec4 pure_block_color; 
 vec2 pixel_size;
 
 #include "/lib/luma.glsl"
@@ -108,9 +108,11 @@ vec2 pixel_size;
 
 #include "/lib/end_portal.glsl"
 vec3 computeRealLight(vec3 omni, vec3 directColor, float directStrength, vec3 shadow, vec3 material, vec3 candle) {
-    vec3 spec_energy;
+    vec3 spec_energy = vec3(0.0); // fix vulkan NaN
     #if MATERIAL_GLOSS > 0
-        if(luma(material) > 0.0) spec_energy = material / (1.0 + material * 0.05); 
+        vec3 safe_mat = max(material, vec3(0.0));
+        float has_spec = step(1e-5, luma(safe_mat));
+        spec_energy = (safe_mat / (1.0 + safe_mat * 0.05)) * has_spec;
     #endif
     return (omni + shadow * directColor * (directStrength * (1.0 + spec_energy)) * (1.0 - (rainStrength * 0.75))) + candle;
 }
@@ -167,8 +169,8 @@ void main() {
 
     // === Auxiliary
     pure_block_color = texture2D(tex, final_uv);
-    lowp vec4 block_color = pure_block_color * tint_color;
-    lowp float block_luma = luma(block_color.rgb);
+    vec4 block_color = pure_block_color * tint_color;
+    float block_luma = luma(block_color.rgb);
 
     pixel_size = vec2(pixelSizeX, pixelSizeY);
     final_candle_color = candle_color;
@@ -212,9 +214,9 @@ void main() {
         #endif
 
         #if defined COLORED_SHADOW
-            vec3 shadow_c = mix(getColoredShadowAL(shadow_real_pos, dither, flat_normal), vec3(1.0), shadow_diffuse);
+            vec3 shadow_c = mix(getColoredShadow(shadow_real_pos, dither), vec3(1.0), shadow_diffuse);
         #else
-            vec3 shadow_c = mix(getShadowAL(shadow_real_pos, dither, flat_normal), vec3(1.0), shadow_diffuse);
+            vec3 shadow_c = mix(getShadow(shadow_real_pos, dither), vec3(1.0), shadow_diffuse);
         #endif
     #else
         vec3 shadow_c = vec3(abs((light_mix * 2.0) - 1.0));
@@ -310,34 +312,38 @@ void main() {
         float isCustomMetal = step(0.998, f0_val);
         float metalID = floor(f0_val * 255.0 + 0.5) * isCustomMetal;
 
-        // Documented in https://shaderlabs.org/wiki/LabPBR_Material_Standard
-        // F = (n-1)² + k² / (n+1)² + k²
-        vec3 f0_iron     = vec3(0.5611, 0.5594, 0.5348);
-        vec3 f0_gold     = vec3(0.9234, 0.6384, 0.2872);
-        vec3 f0_aluminum = vec3(0.9213, 0.9168, 0.9161);
-        vec3 f0_chrome   = vec3(0.5598, 0.5555, 0.5501);
-        vec3 f0_copper   = vec3(0.9255, 0.6433, 0.4497);
-        vec3 f0_lead     = vec3(0.6620, 0.6558, 0.6120);
-        vec3 f0_platinum = vec3(0.6931, 0.6698, 0.6277);
-        vec3 f0_silver   = vec3(0.9634, 0.9458, 0.9084);
+        vec3 material_f0 = vec3(1.0);
+        if(isCustomMetal > 0.5) {
+            // Documented in https://shaderlabs.org/wiki/LabPBR_Material_Standard
+            // F = (n-1)² + k² / (n+1)² + k²
+            vec3 f0_iron     = vec3(0.5611, 0.5594, 0.5348);
+            vec3 f0_gold     = vec3(0.9234, 0.6384, 0.2872);
+            vec3 f0_aluminum = vec3(0.9213, 0.9168, 0.9161);
+            vec3 f0_chrome   = vec3(0.5598, 0.5555, 0.5501);
+            vec3 f0_copper   = vec3(0.9255, 0.6433, 0.4497);
+            vec3 f0_lead     = vec3(0.6620, 0.6558, 0.6120);
+            vec3 f0_platinum = vec3(0.6931, 0.6698, 0.6277);
+            vec3 f0_silver   = vec3(0.9634, 0.9458, 0.9084);
 
-        vec3 metal_f0 = f0_iron;
-        metal_f0 = mix(metal_f0, f0_gold,     step(231.0, metalID));
-        metal_f0 = mix(metal_f0, f0_aluminum, step(232.0, metalID));
-        metal_f0 = mix(metal_f0, f0_chrome,   step(233.0, metalID));
-        metal_f0 = mix(metal_f0, f0_copper,   step(234.0, metalID));
-        metal_f0 = mix(metal_f0, f0_lead,     step(235.0, metalID));
-        metal_f0 = mix(metal_f0, f0_platinum, step(236.0, metalID));
-        metal_f0 = mix(metal_f0, f0_silver,   step(237.0, metalID));
+            vec3 metal_f0 = f0_iron;
+            metal_f0 = mix(metal_f0, f0_gold,     step(231.0, metalID));
+            metal_f0 = mix(metal_f0, f0_aluminum, step(232.0, metalID));
+            metal_f0 = mix(metal_f0, f0_chrome,   step(233.0, metalID));
+            metal_f0 = mix(metal_f0, f0_copper,   step(234.0, metalID));
+            metal_f0 = mix(metal_f0, f0_lead,     step(235.0, metalID));
+            metal_f0 = mix(metal_f0, f0_platinum, step(236.0, metalID));
+            metal_f0 = mix(metal_f0, f0_silver,   step(237.0, metalID));
 
-        vec3 material_f0 = mix(vec3(f0_val), metal_f0, isMetal);
+            material_f0 = mix(vec3(f0_val), metal_f0, isMetal);
+        }
     #else
         vec3 material_f0 = vec3(1.0);
     #endif
 
     if (block_type == 3 && get_sat(pure_block_color.rgb) > 0.1 && pure_block_color.r > 0.5){
-        block_color.rgb = saturate(block_color.rgb, mix(1.8, 1.25, rainStrength));
-        block_color.rgb = saturate(block_color.rgb, mix(0.5, 1.0, min(luma(shadow_c) + rainStrength, 1.0)));
+        block_color.rgb = saturate(block_color.rgb * vec3(1.0, 0.675, 1.0) * 1.15, mix(1.0, 1.5, rainStrength));
+        block_color.rgb = saturate(block_color.rgb, mix(0.3, 0.3, min(luma(shadow_c) + rainStrength, 1.0)));
+        block_color.rgb *= mix(vec3(1.0, 0.7, 0.65) * 1.6, vec3(1.0), min(luma(shadow_c) + rainStrength, 1.0));
         }
 
     if (block_type == 4){
@@ -345,10 +351,10 @@ void main() {
         block_color.rgb = saturate(block_color.rgb, mix(0.6, 1.0, min(luma(shadow_c) + rainStrength, 1.0)));
         }
 
-    block_color.rgb = saturate(block_color.rgb, mix(1.0, 0.7, rainStrength));
+    block_color.rgb = saturate(block_color.rgb, mix(1.0, 0.75, rainStrength));
 
     #if (MATERIAL_GLOSS > 0 && !defined NETHER)
-        vec3 gloss;
+        vec3 gloss = vec3(0.0);
         if(block_type != 1.0){
             gloss = ggxSpecular(sub_position3, lmcoord_alt, final_gloss_power, bumpedNormal, direct_light_color * glossParms.r, isMetal);
         }

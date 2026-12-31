@@ -9,14 +9,10 @@
         }
     #else
         #if COLOR_SCHEME != 5
-            #if VOL_LIGHT < 1 && V_CLOUDS > 0
-                float fogInfluence = dayBlendFloatVoxyN(mix(1.0, 1.333, pow(sunInfluenceV, 0.333)), mix(1.01, 1.333, pow(sunInfluenceV, 0.333)), 1.0, dayMixerV, nightMixerV, dayMomentV);
-            #elif VOL_LIGHT > 0 && V_CLOUDS < 1
-                float fogInfluence = dayBlendFloatVoxyN(mix(1.0, 1.11, fastpow(sunInfluenceV, 6.0)), 1.0, 1.0, dayMixerV, nightMixerV, dayMomentV);
-            #elif VOL_LIGHT > 0 && V_CLOUDS > 0
-                float fogInfluence = dayBlendFloatVoxyN(mix(1.0, 1.11, fastpow(sunInfluenceV, 6.0)), 1.0, 1.0, dayMixerV, nightMixerV, dayMomentV);
+            #if (VOL_LIGHT == 0 && V_CLOUDS > 0)
+                float fogInfluence = dayBF(mix(1.0, 1.333, pow(sunInfluenceV, 0.333)), mix(1.01, 1.333, pow(sunInfluenceV, 0.333)), 1.0);
             #else
-                float fogInfluence = dayBlendFloatVoxyN(mix(1.0, 1.11, fastpow(sunInfluenceV, 6.0)), 1.0, 1.0, dayMixerV, nightMixerV, dayMomentV);
+                float fogInfluence = dayBF(mix(1.0, 1.11, fastpow(sunInfluenceV, 6.0)), 1.0, 1.0);
             #endif
         #else
             float fogInfluence = 1.0;
@@ -56,7 +52,7 @@
             }
         #else
             if(isEyeInWater == 0) {  // In the air
-                blockColor.rgb = mix(blockColor.rgb, fog_texture, frogAdjust);
+                blockColor.rgb = mix(blockColor.rgb, fog_texture * fogInfluence, frogAdjust);
             }
         #endif
     #endif

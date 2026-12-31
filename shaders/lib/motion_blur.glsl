@@ -10,7 +10,7 @@ vec3 motion_blur(vec3 color, float the_depth, vec2 blur_velocity, float dither, 
         vec3 m_blur = vec3(0.0);
 
         blur_velocity =
-            (MOTION_BLUR_STRENGTH * blur_velocity) / ((1.0 + length(blur_velocity)) * (frameTime * 500));
+            (MOTION_BLUR_STRENGTH * blur_velocity) / ((1.0 + length(blur_velocity)) * (frameTime * 500.0));
 
         vec2 coord = texcoord - blur_velocity * (1.5 + dither);
 

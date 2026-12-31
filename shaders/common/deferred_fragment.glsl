@@ -239,7 +239,7 @@ void main() {
         #if defined DISTANT_HORIZONS || defined VOXY
             float dynamic_density = 0.03 + (0.01 * sunInfluence * sunDayFactor);
         #else
-            float dynamic_density = 0.04 + (0.04 * sunInfluence * sunDayFactor);
+            float dynamic_density = 0.05 + (0.04 * sunInfluence * sunDayFactor);
         #endif
 
         float invFogAdjust = 1.0 / FOG_ADJUST;

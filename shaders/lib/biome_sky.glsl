@@ -66,7 +66,7 @@ float taiga_snow = clamp(taiga + snow + hill, 0.0, 1.0); // Pre-calculated
         vec3 biome_sky_low = pre_biome_sky_low * arid_sky2;
     #else
         vec3 biome_sky = mix(vec3(1.0), vec3(1.65), rainStrength);
-        vec3 biome_sky_low = mix(vec3(1.0), vec3(1.65), rainStrength);
+        vec3 biome_sky_low = vec3(1.0);
     #endif
 #endif
 
